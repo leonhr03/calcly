@@ -7,7 +7,6 @@ Eine React-Web-App zum Üben alter Realschul-Matheprüfungen. Auf der Startseite
 ## Geplante Features
 
 - [ ] Übersicht aller Prüfungsjahrgänge
-- [ ] Filter nach Haupttermin und Nachtermin
 - [ ] Suche nach Jahr oder Thema
 - [ ] Quiz pro Jahrgang mit Auswertung
 - [ ] Lösungswege Schritt für Schritt
