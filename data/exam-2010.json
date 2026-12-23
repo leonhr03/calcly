@@ -1,0 +1,523 @@
+{
+  "year": 2010,
+  "tasks": [
+    {
+      "id": "2010-P1",
+      "part": "P",
+      "number": "P1",
+      "points": 4,
+      "category": "Körper",
+      "text": "Ein zusammengesetzter Körper besteht aus einem Zylinder mit aufgesetztem Kegel. Aus diesem Körper wird eine Halbkugel herausgearbeitet (siehe Achsenschnitt). Es gilt: $r = 3{,}0\\,\\text{cm}$ (Radius des Zylinders), $h = 8{,}6\\,\\text{cm}$ (Höhe des Zylinders), $s = 3{,}8\\,\\text{cm}$ (Mantellinie des Kegels).",
+      "images": [
+        {
+          "name": "2010-P1",
+          "mime": "image/webp",
+          "data": "UklGRtwCAABXRUJQVlA4TNACAAAv0cBjAA8w//M///MfeKDjbHscyZnBVqG3A+gm1rkGKIDBbKGPUEehM4d1A1PeM7PhWVhtiv8XiPz+X+oi44j+TwB2fHHnZBS0905GQdsxGQXtvZMd3LqD/2+H6787pF93yH6H4nYQrGYzkM0CkMwiJJolSDDLkNlshUCMHCAoRh4AslHYJKO4uRqljTd63DgjAQQQE4dKMfG1TyahFk3+qQWTjKoH8FFVag7Ac5XUsAJvROHQzMAjFJeNAEjAb5rYisALTWoFYBJFbs2A05QWBG80sqkWvAA3g8z4qAhMQrMRmasqMV6VK7JxqpWBKByoovDcJ0XgoiLW6kGROK945JxCOKyUgzJTviG1RAVNpP7RBCprZqo02sKIqhAO6kxcdImIuiuRWtLwRNY5ouggLTEojRkGnxqBIGMjWoRGsvCNbOEaqwXWigMpRK54m1QJNrESbULlk81cKQwtGzEqwAt3W96epvNteXuazrfl7Wk635a3p7yBsU5Gge6bjALdN+kK3TcZBbpvMgp0B2QU6L7JKNB9k67QfZNRoPsmo0B3QKhLXx4UdJ6WPf7Z4XIfZBToDHRMukL3TUaB7puMAt0BGQW6bzIK9P375me7Fw8/PrOaVggWoz8AwWQzrxs8mPyC6k8mt5pbDSY0/zD4p3UxyC1nsG4EAFbVDOKT6spcVZ+YWbUyWBUOdFZ4Limu3FWROK/InFOUmlQgnCgKNUPxiQqaSEVNoFKj6amscVTRQBhRFcKhKY1MeF0igi4eI+oCkVptT2SdI4oO0hKDcgSHtrRyw1ukIwSLeIRIkKGRLPwRsoU7QiGkBTmAmJT9HEzzft4m7Rdsok6OFG3CvWBrycY/qWzjdHKkYoP/7wT9pMToUSWjQD8pGOcjyZ24LW9P0/m2vD1N59vy9jSdb8vb0wa0gFdoOyZ36gej6os9/tjj012RUdB2TEZBO0Q="
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Berechnen Sie das Volumen des Restkörpers.",
+          "type": "input",
+          "solution": "208,6",
+          "unit": "cm³",
+          "tolerance": 1
+        }
+      ]
+    },
+    {
+      "id": "2010-P2",
+      "part": "P",
+      "number": "P2",
+      "points": 4.5,
+      "category": "Trigonometrie",
+      "text": "Ein Quadrat und ein Rechteck haben die Punkte $B$ und $C$ gemeinsam. Es gilt: $\\overline{CD} = 4{,}8\\,\\text{cm}$, $\\overline{FH} = 10{,}0\\,\\text{cm}$, $\\alpha = 57{,}0^\\circ$.",
+      "images": [
+        {
+          "name": "2010-P2",
+          "mime": "image/webp",
+          "data": "UklGRpAFAABXRUJQVlA4TIQFAAAvccFUAN/AIJKkOO2GXwAWEIHtL/GCDQaRJDUavOQkACOIRAAWEJA+egFNJKlZBCEAu5TYScUgJvMf8J3Pj4//4bsYBIMOCs2QKBRIQTIEeN5pOD9rCmSk0SC5prL6SW3Bo23bTmpt29YaQS69uEWFO8B9/ke6xEAYjDuuiP5PgP+395Wft2rPHide7Mrjc2W+K5OshVul2kJX7tit8jD3DaPPHyemDLufmZy/0pUJ1je36oXHqTbBWobihT0/VBcm822MAvPjYXqceDqm2BSFW+VRbhmKH0/v5xTrm1uVbfczU7bZN0xzfZNjXoH6R98AdYrZN8xP7vbR0sfpyeiOH6/fOxPDo+X+5xtoroEmGz5NNDDZwPkkA1/NMXw9w8BkA99OL/xgcoHJBn42scBP5xV+PqvAZAO/mlHglxMKv55OYLKBS0wlcJmZhEvNIzDZwAXnELjoFMKFJxCYbODyswfXmDtgsoErzRtwtWmDK04aMNnAdScMuPZ8wfVnC5hs4CZmCriRiYKbmSZgsoFbmiLgtmYIbm1+gLv1ODF7q2LU8nNcHbjBa4ChiE/LfL0u3OQl3SqftjAU0WlhKNS+gXpFYBTsG8bgXKH26f1MV64F3OpV2NKVobmfGZ3tG+p1gNu9jseJOjRXunLOfxauArd8HV4YQ9MyFC+8uxQwIlNoLkyuCtz4lbThGdcEbn464A6u5BKeaTVgVO5nxtC0DMU6wH1cx+N0q0LTN7fqhZauXAi4l+toGYrQ3M+Mc48To8vA/VxF3zAa2yvUMxdu1SLA0FxgKILjBbpS7RuoXQC4q0vixaEwvC3ztd8Dd3YNXWmIL09G3/0I7u5yjuIHwGQD9/jY4T4fOTDZwN0+auCOHzTc9UMGJhu494cL3P/lEX0juAIjn2+gyYYmG5hs4PM8w/ksA5MNfDnF8M0EA5MNfD+5wE/mFn42s8BkAz+eVvjFpAKTDfxuRuG38wlMNnCByYSLTCUw2cCl5hEuN4vAZAMXnUK48AQCkw1cfvbgGnMHTDZwpXkDrjZtcMVJAyYbuO6MwbXnC5hs4AYmC25iqoDJBm5lnuB2ZgmYbOCmpghubIKAyQZub3bgFucGmGzgRicGbnZagMkGbnlKgNueEbj1+QAmG7iDQQM2CncxaCqzmwLmxjzARoB7Gb+fsAW4n8dAgZWB6aLCisBdPRAKrAR39lCorAHMHWFp4P4eDmVZuMcHRBYEJpGwEHCnD4myCNztgyLfA7NJ+A6454dF+Qbu+4GRj4FpJZ8Bd/9wYQAPjbwHZpe8Acbw4MgrYBSPjsxhHIN3BSbtm6H4FphELaO2Q9Ey+nlUMJShuzIUaltfbtUXRAxm6C6Mqo+/NUPxFcyjx4n6hxcmPw/GM3a3aqb+HEY0dtQ/Hqeu/BSYTF6eXfkUGNTQXZnU+/n299rHP97DsIbOC6NeqPu/Fn+p3gFzyha4VXph8nUwssH7OMb2iIDJBob3cGCADwaYbGCMjwRG+TiAyQYG+hiAoT4EGOzAPE63aq5vuvJzYLKB8Y4eRjx2YLKBQQ8chj1sYLKBkQ8NL79j7P/N4FY52zf/D9xXf/33679f//3679d/v2nL4MX9wrlvGIP2ODE77tnjxIu3aiktdGX0GIpQPU63P6ij1pX+7BumPetKl35l+JMpeF7pykhdGPvmVgXvcQrV43Sr7mfG4PXNUASqZSi8MhSh6xtG43Q/U+vjRB0z5kf3jBenZfRNV6oXpuANRaBaJtUrXRmyrvTphaHYsa500Y8T82Po7mfqMF15cSgiZ8sUpguTT6/cqhzrG+pn9zNT5O5nxii1DMUzW7oybvczXRmk+5nR2b6hDhgv1u4Yr07f65uunPPCUMRtKIzSr/8zGA=="
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Berechnen Sie den Umfang des Vierecks $BEFC$.",
+          "type": "input",
+          "solution": "19,8",
+          "unit": "cm",
+          "tolerance": 0.15
+        }
+      ]
+    },
+    {
+      "id": "2010-P3",
+      "part": "P",
+      "number": "P3",
+      "points": 4.5,
+      "category": "Körper",
+      "text": "Das Schrägbild zeigt eine Pyramide in einem Würfel. Es gilt: $a = 8{,}0\\,\\text{cm}$, $\\varepsilon = 58{,}0^\\circ$.",
+      "images": [
+        {
+          "name": "2010-P3",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Wie groß ist das Volumen der Pyramide?",
+          "type": "input",
+          "solution": "128",
+          "unit": "cm³",
+          "tolerance": 1
+        },
+        {
+          "id": "b",
+          "question": "Berechnen Sie die Länge $\\overline{ES}$.",
+          "type": "input",
+          "solution": "6,0",
+          "unit": "cm",
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "2010-P4",
+      "part": "P",
+      "number": "P4",
+      "points": 3,
+      "category": "Gleichungen",
+      "text": "Lösen Sie das Gleichungssystem: (1) $\\frac{x-3}{2} = y + 1$, (2) $\\frac{2x-5}{3} - 10(y-1) = 16$",
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Geben Sie die Lösung als Zahlenpaar $(x\\,|\\,y)$ an.",
+          "type": "input",
+          "solution": "(4|-0,5)",
+          "alternatives": [
+            "4; -0,5",
+            "(4|-1/2)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2010-P5",
+      "part": "P",
+      "number": "P5",
+      "points": 3.5,
+      "category": "Funktionen",
+      "text": "Die nach unten geöffnete Parabel hat die Gleichung $y = -\\frac{1}{4}x^2 + 5$. Die Gerade $g$ hat die Steigung $m = \\frac{1}{2}$ und schneidet die y-Achse im Punkt $P(0\\,|\\,3)$.",
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Zeichnen Sie die Parabel in ein Koordinatensystem.",
+          "type": "none",
+          "solution": "Scheitel $(0\\,|\\,5)$, z. B. $(\\pm 2\\,|\\,4)$, $(\\pm 4\\,|\\,1)$"
+        },
+        {
+          "id": "b",
+          "question": "Berechnen Sie den Schnittpunkt von $p$ und $g$ mit der positiven x-Koordinate.",
+          "type": "input",
+          "solution": "(2|4)"
+        },
+        {
+          "id": "c",
+          "question": "Berechnen Sie den Schnittpunkt von $p$ und $g$ mit der negativen x-Koordinate.",
+          "type": "input",
+          "solution": "(-4|1)"
+        }
+      ]
+    },
+    {
+      "id": "2010-P6",
+      "part": "P",
+      "number": "P6",
+      "points": 3.5,
+      "category": "Wahrscheinlichkeit",
+      "text": "In einem Behälter befinden sich drei blaue und drei rote Kugeln. Viola führt zwei Zufallsexperimente durch: Experiment 1: Sie zieht zwei Kugeln mit Zurücklegen. Experiment 2: Sie zieht zwei Kugeln ohne Zurücklegen. Sie vermutet: „In beiden Experimenten ist die Wahrscheinlichkeit, zwei verschiedenfarbige Kugeln zu ziehen, fünfzig Prozent.“",
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Wie groß ist die Wahrscheinlichkeit für zwei verschiedenfarbige Kugeln bei Experiment 1?",
+          "type": "input",
+          "solution": "1/2",
+          "alternatives": [
+            "50%",
+            "0,5",
+            "18/36"
+          ]
+        },
+        {
+          "id": "b",
+          "question": "Wie groß ist die Wahrscheinlichkeit für zwei verschiedenfarbige Kugeln bei Experiment 2?",
+          "type": "input",
+          "solution": "3/5",
+          "alternatives": [
+            "60%",
+            "0,6",
+            "18/30"
+          ]
+        },
+        {
+          "id": "c",
+          "question": "Stimmt Violas Vermutung?",
+          "type": "choice",
+          "options": [
+            "Ja",
+            "Nein"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": "2010-P7",
+      "part": "P",
+      "number": "P7",
+      "points": 3.5,
+      "category": "Statistik",
+      "text": "Die Klasse 10c wurde über die Anzahl der im letzten Monat versandten SMS befragt. Jungen (12): 5, 0, 39, 21, 77, 14, 46, 25, 128, 24, 35, 66. Mädchen (15): 37, 29, 67, 36, 10, 47, 34, 177, 56, 116, 28, 51, 80, 0, 132.",
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Um wie viel Prozent liegt das arithmetische Mittel der versandten SMS der 15 Mädchen über dem der 12 Jungen?",
+          "type": "input",
+          "solution": "50",
+          "unit": "%",
+          "tolerance": 0
+        },
+        {
+          "id": "b",
+          "question": "Geben Sie den Zentralwert der Jungen an.",
+          "type": "input",
+          "solution": "30",
+          "tolerance": 0
+        },
+        {
+          "id": "c",
+          "question": "Geben Sie den Zentralwert der Mädchen an.",
+          "type": "input",
+          "solution": "47",
+          "tolerance": 0
+        },
+        {
+          "id": "d",
+          "question": "Florian (20 SMS), Eva (15 SMS) und Laura (170 SMS) teilen ihre Werte nachträglich mit. Wie lautet der neue Zentralwert der Jungen?",
+          "type": "input",
+          "solution": "25",
+          "tolerance": 0
+        },
+        {
+          "id": "e",
+          "question": "Wie ändert sich dadurch der Zentralwert der Mädchen?",
+          "type": "choice",
+          "options": [
+            "Er bleibt 47",
+            "Er wird kleiner",
+            "Er wird größer"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "id": "2010-P8",
+      "part": "P",
+      "number": "P8",
+      "points": 3.5,
+      "category": "Prozentrechnung",
+      "text": "Die Grafik veranschaulicht die Zuschauerentwicklung eines Fußballvereins von der Spielzeit 03/04 bis zur Spielzeit 08/09. Entnehmen Sie der Zeichnung die notwendigen Werte so genau wie möglich.",
+      "images": [
+        {
+          "name": "2010-P8",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Zwischen welchen Spielzeiten liegt die größte Steigerung vor?",
+          "type": "choice",
+          "options": [
+            "03/04 → 04/05",
+            "05/06 → 06/07",
+            "06/07 → 07/08"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "b",
+          "question": "Wie viel Prozent beträgt diese Steigerung?",
+          "type": "input",
+          "solution": "8,6",
+          "unit": "%",
+          "tolerance": 0.6
+        },
+        {
+          "id": "c",
+          "question": "Für die Prognose 09/10 wird die prozentuale Veränderung zwischen 07/08 und 08/09 verwendet. Mit welcher Zuschauerzahl kann der Verein für 09/10 planen?",
+          "type": "input",
+          "solution": "446000",
+          "unit": "Zuschauer",
+          "tolerance": 3000
+        }
+      ]
+    },
+    {
+      "id": "2010-W1a",
+      "part": "W",
+      "number": "W1a",
+      "points": 6,
+      "category": "Trigonometrie",
+      "text": "Im Quadrat $ABCD$ gilt: $\\delta = 66{,}0^\\circ$, $\\varepsilon = 97{,}0^\\circ$, $\\overline{AD} = 6{,}3\\,\\text{cm}$, $\\overline{DE} = 4{,}1\\,\\text{cm}$.",
+      "images": [
+        {
+          "name": "2010-W1a",
+          "mime": "image/webp",
+          "data": "UklGRsIEAABXRUJQVlA4TLYEAAAvPAFVAL+gELat6AgFkEIAucW1by5pKGgkNRr/xhAA/esFBY0kNfti6CAA33hAQC9imP+Avz8fHt7BXUiEBJkASQScwCgNlKe4lv1BM19VDyzkfODbtm0rkiTbao2bBAQCIiEQ/P+3KoIgU2ROZiEuEtH/CfB/cw8NT9sqDwwNQF8EB31x/IaGp0sobeXqA/ri6A0NbaWOMyyBebuwHLxxpi9cfdCVgfmgK4/dna50fZxZQhsa6mM3sRj4NieWQzfO1B92PXRD01Yf9TjxTAdvnKk/aZxZDp0Ty4Y7XRnY0LTVsbvTlc8mrgb2oC+O3TjTF2t32iqw24XFg3+7QK2OMyyGNUFfHD1vF55eDYSNfWEGvK/0haF1pT9rkxU/wlDxAJPbJDM9APriFcwU8srjqkNDV+aZf1XqOGcTeeH2j8o9M4Zs83a55hzHmSWnyAtDA12ZaYamK73TldswZ8iGoVlUH1yzzNRWf4amrfKJPBnnrvwzztswc8ja0Kw5ZZlxbqs/49wXGzB7yIoPlj93anPMOLPo7bKYV2RFH0BXuhVzyo55RPbCPCL74ClG9sCcgxlFXsLzjLyAmUU2Yc7B/CJPwIyDB/wryB/MOGC2ETzo38KsI3lHTjxy4pETj+QdOfHIiUdOPJJ35MQjJx458UjekROPnHjkxCN5R048cuKRE4/kHTlXDA0bu/Lj5GTRVr47KDnxSN6RE48cGl7j+ZI9AL+fHBNA3aGtfHcOAFyPgBwMwI0xkAMBuD2nAL4cBTkCgHvmEcCd4yBJB7h/7gB86ytBfoakGeC7YyHpBRhgpgAMMxqSUIDBZgfAkOMhKQQYeEYADD8ikjSAHxkTSRbATz1+gB8cFUkPwM8+coAfHxdJCMBveMwAv2RkJAUAv+fRAvyqsZGoAX7b6Ei0AL/wQQL8zvGR+AB+7cMD+M0jJC+w/qUAv3zU+Os6q98F8PvHSFbAHeFrAEYxSiLgzvANAGMZq7fChwFGNE7yFoXPAYxrkiifARjdSMm7JDzAGCfCBNAXWyQswEjHSjbdLm2lE32xRcIBjHe0ZMuDRR2aFyQMwKgnxI68DzD28ZIN49yVu8h7ABMwCfQOdOVrsh9gGkZMng1NW7nvXoDJmAQTi3uzA2BKxkzWhoZaHeeufBtgYkZNVsaZRb1dqF+TLYDpmQLeLtSOM33xBsAkjZusOM4AtbuiAqZqGrwVwISNnLwLMG1TBjB5Yye7AaZw9GQXwEROEMB0jp9sA0zqpABM7QSQFcAETwTANE8BwWRPgpT/aWho2NhWZ5uuNO3/Gxcbr6ebrjTt/+cKW6/nmgP489/Pfz///fz389/Pfz//nSTyYni/bD9gyQFDw9OuDGmcoS+yAiwB3S7//Dd1HqhdfUAdzsT1QV/kBCeuwQwN9e3SVlnhTleGcqcrx5lrnhlnFr3TlTlh4mqgt0tb6dCwZISJtgploi/Uib7IABtrAx0aatXbhTonXEO5s/GaAWpXh4a+CGKct7RVNnBoqIO4XahdHRqWfODENYiJvlhzoiszy9Cw+PR2oc4GQ8MSwp2ufDbO9EUmGBq6MoBx5urGO2119LbWBni7tNWWoeGaCxb/T2A="
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Berechnen Sie den Umfang des Vierecks $DEFC$.",
+          "type": "input",
+          "solution": "17,57",
+          "unit": "cm",
+          "tolerance": 0.15
+        }
+      ]
+    },
+    {
+      "id": "2010-W1b",
+      "part": "W",
+      "number": "W1b",
+      "points": 4,
+      "category": "Trigonometrie",
+      "text": "Im Dreieck $ABC$ liegt das gleichseitige Dreieck $DBC$. Der Mittelpunkt der Strecke $\\overline{AC}$ wird mit $M$ bezeichnet.",
+      "images": [
+        {
+          "name": "2010-W1b",
+          "mime": "image/webp",
+          "data": "UklGRvoDAABXRUJQVlA4TO0DAAAvuEE+AA8w//M///MfeKCjbXNcWelzGTrkYQUnZAFERFoHGSuAcIa6Q86Y46WIrEMzz6DD6FD3Pg7UfmTVH9hWlUrMJBH9nwD0evrH4Hzby/Wll19uenk09rIMvaz4x2noZenm0djLLze9XF96Od/2Iv/vGHVz5l6e6eb50suLvbiXcifjy6mTuZvyeuyD+M3Qx4BeJrzl+8hEnaxE1IWDJ3APYzcJgVB6WBAJuQPiXgYgEVIHEch9zDuxgxUohGDPoZcAgAne3gQQCGRv6YUY8CCArXkAoYvxqFibAcRNtrb2QgCQNsnYsMmbaGzqZtmUTTDGG+7AocLbGjeEDdmaN76HUgO2RLwJe8XSgF6mnbiXLeWd1MFalww57Oa9aGjcK/aSIBha9njP2yHuZcAuYY/sxD1vb5aAzax74ahYcdiP5oIsW5kO0lGysvRCfJCPohGPw2JtVAhG5iM+8kbWA4IxggLZGI68tUkDbGI5CjXFBB9FYw4q2cJYkWoS8KDZXJEFp2ZFJwKvcCPiilJHvDYaUMk1wcCk5EFXrXIFwdaqRCBGG4dKXwVuNtYEybq2SWoFr3CbpSZKTm2Ia1JdxgM0GaCWcKgVq7KpWS+2WqtKXWjkUM2WQgPfaKoiWFqqvIAacQNwE4fqYGlsUprMdVGSm5S6ZIi4SWoxoD4bmgRFElvkNqHFKmA7Dm18g1FAkFCDJPCGlkZgNWJBsDNAGGVFLTbLarMk2VklWZa0HJpFrSAqZqZ2QWsRsRViCUHmlTzakdIo8mZmUVAA66y9EMRRo6gMJrLKJEtWFlnWSCpsImo4yIuRUYE1gsbcTZERNLwCsQ1SGCD3RiaFoAKWZStFtipEG64oJJ0sGrtJWSHrJNFiJkqIk0IxMUCDdYIkIlrxklmDYGJFkHklEjj0EgAvC0rgukklapW6pRdigGRJK1d5WEpVo062MAMAi4pWrFp7IeiwVqgZADguEoKWr5lweerH0uSstdBH11/LfNULVVTD7u3pmyaOqsBHDm6YPytZEmqC1ggM87MsijWToBzNwDjPaJG1CvCLRqopgnxADDzQyDUsSAcDgPM8I+kRlCYATqPoxYPczkvCwQo4Fa4I7i0VB8B9OC0iQs35jTq/NwKgu9e3LaJSAoDLeRX5BrS3bLaSUOXeqgNviI9iA5DGAK3YomyihSTKm1ktNVvVcouEExx6OV/1+BAn9Pp/hBu1x27rTpcqd7fNpcUVTvhAbb6pW1DnuMnYgviEp/XeafWc3vBH5HDCG2zj9LDuqie6Wm0sqCPuBeuJWG9s5LD84fzSgtbTgFnrsUvd6VJ3xU1uW9zFCb3+iwAA"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Weisen Sie ohne Verwendung gerundeter Werte nach, dass gilt: $\\overline{MB} = \\frac{e}{2}\\sqrt{7}$",
+          "type": "none",
+          "solution": "$\\overline{AC} = e\\sqrt{3}$, also $\\overline{MC} = \\frac{e}{2}\\sqrt{3}$. Pythagoras im Dreieck $BCM$: $\\overline{MB}^2 = \\frac{3}{4}e^2 + e^2 = \\frac{7}{4}e^2$, also $\\overline{MB} = \\frac{e}{2}\\sqrt{7}$."
+        }
+      ]
+    },
+    {
+      "id": "2010-W2a",
+      "part": "W",
+      "number": "W2a",
+      "points": 6,
+      "category": "Körper",
+      "text": "Ein zylinderförmiger Behälter hat eine kegelförmige Vertiefung. Er liegt waagrecht und ist zur Hälfte mit Wasser gefüllt. Die Maße sind: $s = 8{,}0\\,\\text{cm}$, $d = 10{,}0\\,\\text{cm}$, $h = 20{,}0\\,\\text{cm}$. Der Behälter wird senkrecht aufgestellt (siehe rechte Skizze).",
+      "images": [
+        {
+          "name": "2010-W2a",
+          "mime": "image/webp",
+          "data": "UklGRpQFAABXRUJQVlA4TIcFAAAvCgJUALegqLZt6rzhS/JDADNjIQRU6emihqJIkpo5L+QgAF7YQHn2cmgaScq0L+Ty1QvACFYRghhK5j/Arx8fHu9QCzh0ljUeCOlBZUaGJ+xiZmwBrtLtCIMWLS4BipIkWW6bKkLy8P2m//9fFySAu9nZBQhdRPR/Arw+z5WCa4VsNfoHIpsK/oHIVqNrhWw1ulbIVqMzMjU8E2CCuP6NPhlevWNTQYZX79hqlOHvNLYaZfg7ja1GGf5OY6tRhlfv2FSQ4dU7thpl+DuNrUYZ/k5jq1GGv9PYapTh1Ts2FWR49Y6tRhn+TmOrUYa/07jcoXe3D6+7MvAPjijhJdf7Pbz9mROM1tv/7P17ZqDtD3ypT3zcdId2PvDz/rzuVN/vX3d9+n4S9Pg4tw8H0eMJoIfY2RP08BAtSYaL2z9wfjsT9g6XP58OHe7a4SXhH0OlLEmGV+/YMDGzU8jwdxqXO8zEPRx/kJyF+w7FNVdMuSQQJgady3B5CpOCwfqe8wSdEs5/fKdcEggXBArzgXFTzgsZrks43x2VeUD/6J9wQaDMBAaKIwkXBAoXBMr4Ka45hQzTEM5sp+aSQJh71ELhfMbplEsC4YJAmXUZZiRcEChnsCXDCe4egbc/E4qyKBzr/Z69X9MJ6AuLUo70xKf6zOvurCYc4/bh7Y9698jfyYRIZZQj3D3yunMA64H1EQ7yhfZrRqnURuEQ3+9pP26mEu6nI2vlEPUF4HM6USLhIPWZ191Ewm+kH6xF+cH7/euueb+fSfgDqY/wzd0jHzd698in5zpln+/37H3dzSP8kVRI2OPdY/Np8UuBB9ZIoRnEykgnEmRG4bd8I0USzkYkoMwmPIKUSZhKeBQpk3JJIEwjPDaFUphD2LFcmU/8SGolzB88gdRKmT3YNbIRxmLdCUm1FCYOnkjKpcyjwysmTBo8PbmlzZTBQRGmEIdJyZTpgouQzEhMGILbh9ddJ3BoFCaUVE2ZJ7hcyiZcEChzBJdMWl2Eqj0B/NcJPDLjoVCx2wf2F0Syog9Kve4e+bhRX/qAC5PaCdV64eNG9fahB9gTWqVVWhVApFVapVVaFUClVVqlVVoVQKVVWqVVWhUgImgjaCNoI2gjAiAiaCNoI2gjaCMCICJoI2gjaCNoIwIgImgjaCNoI2gjAiAiaCPYK60C+sRf96GgtAolkBWdFHsJUV788d3j259vXneudEG4RgoHUeB+YRk6SZT4AJ/4WwFOIEWDqNgzn73AOtABosqHvN/zpb5AVaRgEEXzmW+zw9VItSAKfZDv98Df24fkcJiIUh+2/hROTaUg5geum2wyJ6rdJTw1gwAxwSQZkoIoeI9whIiSdwjXJ+WBmGdSHKLq/cEUawMx1ySTbCEKfxwywyVSOaL0vcEspCYQU07yIBGi+p3BkYGYKpiJFANiAEuyWEpBDGFXsCYpQsw+KQMxij3BxVIsiPmC+UgOrAxiIGsn/SOGsh84IhBTBpOmb8RoVk86BjFpsDBrhRjQTuCyWZR0ihjSCcAaIOYNZib9gRjVAZDeEOPaBRwJiKmD6dMTYmiHQNa1aIjJg8unKhCjmx/2QFbFYojxnSYQ8wf7IOkRQzwKkhvEDMJupgYxyslhR1nP6YlxLgnrkKQgJhGWiNMQQ50a9kUSgrgUgBjtY7A3A+yNJEOMd2LYYTKBOMcdmRjyo7k+XDHrkSwgzkCSAsSoH8McsE4cRIx7VtgrWR3ExQAx9MdybdhxVgUxn7DrLO6HEKM/EYjxTwnXzspkHRBnKVkYDTEFj+LasF4QE8NVYf9kYRCzsCQJLm8e7uH4qwCUVgVQaZVWaZVWBVBplVZplVYFUGmVVmmVVgVQYWG/p9lqdK2QrUbXCtlqdK2QrUYXrQA="
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Wie hoch steht das Wasser im aufgestellten Behälter?",
+          "type": "input",
+          "solution": "11,04",
+          "unit": "cm",
+          "tolerance": 0.1
+        }
+      ]
+    },
+    {
+      "id": "2010-W2b",
+      "part": "W",
+      "number": "W2b",
+      "points": 4,
+      "category": "Körper",
+      "text": "Aus einem rechteckigen Stück Papier (Breite $70{,}0\\,\\text{cm}$) wird der Mantel einer sechsseitigen Pyramide gefertigt. Der Punkt $M$ ist Mittelpunkt der Seitenkante.",
+      "images": [
+        {
+          "name": "2010-W2b",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Bestimmen Sie die Länge der Strecke $\\overline{MN}$ in der Pyramide.",
+          "type": "input",
+          "solution": "31,02",
+          "unit": "cm",
+          "tolerance": 0.2
+        }
+      ]
+    },
+    {
+      "id": "2010-W3a",
+      "part": "W",
+      "number": "W3a",
+      "points": 6,
+      "category": "Funktionen",
+      "text": "Im Schaubild sind die Geraden $g_1$ und $g_2$ dargestellt. Die Punkte $P$ und $Q(2\\,|\\,-4)$ liegen auf einer nach oben geöffneten Normalparabel.",
+      "images": [
+        {
+          "name": "2010-W3a",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Bestimmen Sie die Gleichung von $g_1$. Entnehmen Sie geeignete Werte aus dem Schaubild.",
+          "type": "input",
+          "solution": "y = 0,5x + 7",
+          "alternatives": [
+            "y = 1/2x + 7"
+          ]
+        },
+        {
+          "id": "b",
+          "question": "Bestimmen Sie die Gleichung von $g_2$.",
+          "type": "input",
+          "solution": "y = 2x - 8"
+        },
+        {
+          "id": "c",
+          "question": "Berechnen Sie die Koordinaten des Schnittpunktes $P$ von $g_1$ und $g_2$.",
+          "type": "input",
+          "solution": "(10|12)"
+        },
+        {
+          "id": "d",
+          "question": "Berechnen Sie die Koordinaten des Scheitelpunktes der Parabel.",
+          "type": "input",
+          "solution": "(5|-13)"
+        }
+      ]
+    },
+    {
+      "id": "2010-W3b",
+      "part": "W",
+      "number": "W3b",
+      "points": 4,
+      "category": "Funktionen",
+      "text": "Gegeben sind die beiden Parabeln $p_1: y = -\\frac{1}{2}x^2 + 5$ und $p_2: y = x^2 - 1$. Die beiden Parabeln schneiden sich in den Punkten $P$ und $Q$. Die Punkte $P$ und $Q$ bilden zusammen mit den Scheitelpunkten $S_1$ und $S_2$ das Viereck $S_1PS_2Q$.",
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Berechnen Sie den Flächeninhalt des Vierecks $S_1PS_2Q$.",
+          "type": "input",
+          "solution": "12",
+          "unit": "FE",
+          "tolerance": 0
+        },
+        {
+          "id": "b",
+          "question": "Begründen Sie, weshalb das Viereck $S_1PS_2Q$ ein Drachenviereck ist.",
+          "type": "none",
+          "solution": "$P(-2\\,|\\,3)$ und $Q(2\\,|\\,3)$ liegen symmetrisch zur y-Achse, $S_1(0\\,|\\,5)$ und $S_2(0\\,|\\,-1)$ liegen auf ihr. Die y-Achse ist also Symmetrieachse des Vierecks."
+        }
+      ]
+    },
+    {
+      "id": "2010-W4a",
+      "part": "W",
+      "number": "W4a",
+      "points": 6,
+      "category": "Wahrscheinlichkeit",
+      "text": "Zwei Glücksräder werden gedreht und die Ergebnisse addiert. Linkes Glücksrad: 1 ($90^\\circ$), 2 ($135^\\circ$), 3 ($135^\\circ$). Rechtes Glücksrad: 4 ($60^\\circ$), 5 ($120^\\circ$), 6 ($180^\\circ$). Gewinnsituation A: „Summe 8 oder 9“, Gewinnsituation B: „alle anderen Summen“.",
+      "images": [
+        {
+          "name": "2010-W4a",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Wie groß ist die Wahrscheinlichkeit für Gewinnsituation A?",
+          "type": "input",
+          "solution": "1/2",
+          "alternatives": [
+            "50%",
+            "0,5",
+            "24/48"
+          ]
+        },
+        {
+          "id": "b",
+          "question": "Für welche Gewinnsituation würden Sie sich entscheiden?",
+          "type": "choice",
+          "options": [
+            "A",
+            "B",
+            "Beide sind gleich gut"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "c",
+          "question": "Das rechte Glücksrad wird so verändert, dass die Sektoren der Zahlen 4 und 5 jeweils den Mittelpunktswinkel $90^\\circ$ erhalten. Wie groß ist jetzt die Wahrscheinlichkeit für Gewinnsituation A?",
+          "type": "input",
+          "solution": "15/32",
+          "alternatives": [
+            "46,9%",
+            "0,469"
+          ]
+        },
+        {
+          "id": "d",
+          "question": "Für welche Gewinnsituation würden Sie sich jetzt entscheiden?",
+          "type": "choice",
+          "options": [
+            "A",
+            "B",
+            "Beide sind gleich gut"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": "2010-W4b",
+      "part": "W",
+      "number": "W4b",
+      "points": 4,
+      "category": "Trigonometrie",
+      "text": "Ein quadratisches Blatt Papier (Format $10{,}0\\,\\text{cm} \\times 10{,}0\\,\\text{cm}$) wird entlang von $\\overline{EB}$ gefaltet. Die Strecke $\\overline{AE}$ hat eine Länge von $4{,}0\\,\\text{cm}$.",
+      "images": [
+        {
+          "name": "2010-W4b",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Berechnen Sie die Länge $\\overline{A'C}$ nach der Faltung.",
+          "type": "input",
+          "solution": "7,88",
+          "unit": "cm",
+          "tolerance": 0.1
+        }
+      ]
+    }
+  ]
+}

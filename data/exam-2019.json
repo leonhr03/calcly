@@ -1,0 +1,510 @@
+{
+  "year": 2019,
+  "tasks": [
+    {
+      "id": "2019-P1",
+      "part": "P",
+      "number": "P1",
+      "points": 4.5,
+      "category": "Trigonometrie",
+      "text": "Im Rechteck $ABCD$ gilt: $\\overline{AB} = \\overline{CD} = 6{,}6\\,\\text{cm}$, $\\overline{EF} = 7{,}2\\,\\text{cm}$, $\\varphi = 59{,}0^\\circ$.",
+      "images": [
+        {
+          "name": "2019-P1",
+          "mime": "image/webp",
+          "data": "UklGRhYFAABXRUJQVlA4TAkFAAAvKYFwALegIJKt5MLgUoAIBKaIWxdqKGgkqRlkYRczCOjNyyuKJKlpxOQgADM8UYgHZDH/AX98fHi8w11kAQ0sVDCVQKqEDFFKVwQymyPKNt9TDzjgQbJttw1t22oNhlx0wIJb9a8rRdBoSbOvubaJ6P8E+D8zr9yPzbtWvj63v4Vh4/H0U6w8PrefAaeu0FYYG9X1A2bvF6D/Lcz+qAv0fj389SG6cuoK7HZg9lP3DBtjU14XTt038Ho8deW1MDbfYdiYy2tl8ju4/hYezr+cKSjz72D2J10Ym+8wbPTldeHUfYfr8dSV1+3A9A2GjcnycoH+wfBX+ykrp67Ehg3G5m7l/CEL0FtiDhuP3/f41FlmOmxfTL770bn1l/gj/VdlSv+z/JvHD8ef9h8xLDn5KKxQsNpYGJsFzu0LMAvDxuz1j86V/ikMw8Kkl3Pr7XBuszFsp04vY6ML8xNYfrLretxxYdqH9cbtsGvehRGQPa7MD9ZTF47r8dx+cT1O7sUQyB4vnLrL2FwYmz0YCV25790dC72MjfsxB/ImrFAwChIU2fckxgTjIEGRF2FMMBISFHkBpkKCg7mQJzAZQk6UHZgOeYD5kKDIHUZEgiJiSsQKBWOCFQpWKBgTrFAwJlihYIWCMcEKBWOCFQpWKBgTrFAwJlihYIWCMcEKBWOCFQrGBCsUrFAwJlihYEywQsEKBWOCFQrGBCsUrFAwJlihYEywQsEKBWOCFQrGBCsUrFAwJlihYEywQsEKBWOCFQrGBCsUrFAwJlihYEywQsEKBWOCFQrGBCsUrFAwJlihYEywQsGYYIWCFQrGBCsUjAlWKFihYEywQsGYYIWCFQrGBCsUjAlWKFihYEywQsGYYIWCFQrGBCsUjAkGhZigBEUygvcQEHxIRYI7CQfuJiiSDIyN5AKfJxVYoeBLiQSmRwKBFQq+nvJa2Tm9AmuNyVc+wJhgbIBdkgR8kvtqYuf0DMYEnwcsvMlXIq94OgYERYGYqPAWjIISFCEnShJ2Ti8ScqKQgVc/owRFeApjoQRF2IXRUMiJ8gDzIeREUTEjQk6UoChBEXKiBEXIiUJOlKAIOVGCIuREISdKUIScKEERcqKQEyUoQk6UoAg5UciJEhQhJ0pQhJwo5EQJipATJShCThRyogRFyIkSFCEnCjlRgiLkRAmKkBOFnChBEXKiBEXIiUJOlKAIOVGCIuREISdKUIScKEERcqKQEyUoQk6UoAg5UciJEhQhJ0pQhJwoQRFyopATJShCTpSgCDlRyIkSFCEnSlCEnCjkRAmKkBMlKEJOFHKiBEXIiRIUIScKOVGCIuRECYqQE4WcKEERcqIERciJQk6UoAg5UYIi5EQhJ0pQhJwoQRFyopATJShCTpSgCDlRyIkSFCEnSlCEnCjkRAmKkBMlKEJOFHKiBEXIiRIUIScKOVGCIuRECYqQE4WcKEERcqIERciJQk6UoAgfVvof9T+mrjAV28rD/jNuBzi3xcfYfMKFPzfmcpu9X6D/gGE7dQtjU3jDxvwB1+PYXI+nLiELs8PGXHi3w6l737CdOl0Ym6IbNmbffz2Ojd4O9KX2sPcDV2bVlanwYH7b7XDq7i6c20Kb/XKF/l0XdvZl58LYvGndMxXehXP7ntvh3PrlhXObjQuTXw8bc9mtjM1bho3+gQtjU3DDBr1vvR7P7aPr8dQV2c7Z9y5MPh425pKb/D82AQA="
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Berechnen Sie den Umfang des Vierecks $EBCF$.",
+          "type": "input",
+          "solution": "27,93",
+          "unit": "cm",
+          "tolerance": 0.1
+        }
+      ]
+    },
+    {
+      "id": "2019-P2",
+      "part": "P",
+      "number": "P2",
+      "points": 4,
+      "category": "Trigonometrie",
+      "text": "Das Dreieck $ABC$ und das Rechteck $ABDF$ überdecken sich teilweise. Es gilt: $\\overline{CE} = 6{,}3\\,\\text{cm}$, $\\overline{DE} = 5{,}1\\,\\text{cm}$, $\\gamma = 38{,}0^\\circ$.",
+      "images": [
+        {
+          "name": "2019-P2",
+          "mime": "image/webp",
+          "data": "UklGRsAEAABXRUJQVlA4TLMEAAAvZUF/AO/AIJKkRm2HJAAL2M8fvGBDUSSp0eAFE3jgjTgExcB9eQmDRpIU1YlhsPR2XwCDmJ//gPf/PFz+zTdpBCq3fPD5eXh8emkCNmyqIDArSQFkjEAkwIKzL1j1DUVt2zaM/P/jTs8YERNAdmXHBKSanez6Zqy2QNq2bTexnLUVCoGBDhjLxtL/fyihoB90T8cR0f8JcNy2kSRJ+Qc+M3u11q+I/of+8HHo2K+2NXScT96uRiBKUv+yrKFjcTpOX+yqMHnZ99CRZeAjc7CwjclbWGFxP45tTN7CRuZgYUNHtjAVJm9hQ8fiTtIXb1bagLhLlcmwNHLRtKTxKOsPyrEypiyRJbJMWSLLlCWyRJYpS2SZskSWyDJliSxTlsgSWaYskWXKElmajsxB0tAt7kiKpgqrpEKUZfVf3fDJq38t7kyK/iuVqJGoq/Tcj1nb4uxr+CfVqOsk7b/+9cm/IUXTl/+y3iao/v/sTWxbdSNF4x2SM1UbG7lHapa7pGX/msNNkjLVxVnYo0QWWyYxSl+QSlzQYVx0TljQVaICut4U9D45Ad1KSkC3UxFAT/bjWI8T7lDfLN30bVeWyBJZpiyRZcoSWSLLlCWyTFkiS2SZskSWKUtkiSxTlsgyZYksU5bIElmmLJFlyhJZIsuUJbJMWSJLZJmyRJYpS2SJLFOWyDJliSyRZcoSWaYskSWyTFkiy5QlskSWKUtkmbJElsgyZYksU5bIElmmLJFlyhJZIsuUJbJMWSLLdeHi2kCF48m3jpwB5tBcqxq6kLXfgNg2cgSpMIe2kTOkyuIMTEM3h7aRM6RKbhy5uLi2lUr7yCHWtlrV0O/k5hEfgFSJ7SPab+jmYGCpsqqBROsV5tBEouk2IKqNxMnFtYnO56DrqXK+GtLk9W7LiN1HMVWy7mwD8UOZMDJhZOIDcZpNznpvyboTNSNq8lkIIxNGJn4oE0Ym2u/273PCyISRiR/KhJGJKUtkiSxTlsgyZYkskWXKElmmLJElskxZIktkmbJElilLZIksU5bIMmWJLJFlyhJZpiyRJbJMWSLLlCWyRJYpS2SZskSWyDJliSxTlsgSWaYskWXKElkiy5QlskxZIktkmbJElsgyZYksU5bIElmmLJFlyhJZIsuUJbJMWSJLZJmyRJYpS2SJLFOWyDJliSyRZcoSWaYskSWyTFkiy5QlskSWKUtkmbJElsgyZYksU5bIElmmLJElskxZIsuUJbJElilLZJmyRJbIMmWJLFOWyBJZpiyRZcoSWSLLlCWyTFkiS2SZskSWKUtkiSxTlsgyZYkskWXKElmmLJElskxZIktkmbJElilLZIksU5bIMmWJLJFlyhJZpiyRJbJMWSLLlCWyRJa/w3pf9oflBVazKZzG5/oXTN58WNxTI39Xst1k7TeID6U6h43FGU+q5IeGbnFDNwfr2shKlWw8/WsOz6Q6B2ljcaaTKlnPDt3ipP5FtJrTqIcLWZIKq/FAfqR/zWE3MnmjyTosEJ8YuRhtRxuLe6BcWY1nZPL39a/J63Bk8nY1suo4VbLtFBZ3W6rEE20sznBShajbh27yZ0M3B5O5mHX/xqrzVMmWs+oPdAEA"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Berechnen Sie den Flächeninhalt des Trapezes $ABEF$.",
+          "type": "input",
+          "solution": "42",
+          "unit": "cm²",
+          "tolerance": 0.3
+        }
+      ]
+    },
+    {
+      "id": "2019-P3",
+      "part": "P",
+      "number": "P3",
+      "points": 4,
+      "category": "Körper",
+      "text": "Ein zusammengesetzter Körper besteht aus einem Würfel und zwei quadratischen Pyramiden. Die Pyramiden haben die gleiche Höhe. Es gilt: $s = 8{,}5\\,\\text{cm}$, $\\varepsilon = 41{,}4^\\circ$.",
+      "images": [
+        {
+          "name": "2019-P3",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Berechnen Sie den Oberflächeninhalt des zusammengesetzten Körpers.",
+          "type": "input",
+          "solution": "334,8",
+          "unit": "cm²",
+          "tolerance": 1
+        },
+        {
+          "id": "b",
+          "question": "Wie weit sind die beiden Pyramidenspitzen $A$ und $B$ voneinander entfernt?",
+          "type": "input",
+          "solution": "14,65",
+          "unit": "cm",
+          "tolerance": 0.1
+        }
+      ]
+    },
+    {
+      "id": "2019-P4",
+      "part": "P",
+      "number": "P4",
+      "points": 3,
+      "category": "Prozentrechnung",
+      "text": "In Deutschland boomt der Verkauf von E-Bikes (siehe Diagramme: Verkaufszahlen von E-Bikes und Verteilung der Fahrradverkäufe 2017).",
+      "images": [
+        {
+          "name": "2019-P4",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Um wie viel Prozent ist der Verkauf von E-Bikes von 2013 bis 2017 insgesamt angestiegen?",
+          "type": "input",
+          "solution": "75,6",
+          "unit": "%",
+          "tolerance": 0.1
+        },
+        {
+          "id": "b",
+          "question": "Berechnen Sie die Anzahl aller Fahrräder, die im Jahr 2017 verkauft wurden.",
+          "type": "input",
+          "solution": "3789474",
+          "tolerance": 2
+        },
+        {
+          "id": "c",
+          "question": "22 % der im Jahr 2017 verkauften Mountainbikes hatten eine Vollfederung. Wie viele Mountainbikes hatten eine Vollfederung?",
+          "type": "input",
+          "solution": "58358",
+          "tolerance": 5
+        }
+      ]
+    },
+    {
+      "id": "2019-P5",
+      "part": "P",
+      "number": "P5",
+      "points": 3.5,
+      "category": "Gleichungen",
+      "text": "Lösen Sie das Gleichungssystem: $\\text{(1)}\\; \\frac{x+2}{4} - y = 6$ und $\\text{(2)}\\; 7 - (x - 2y) = y$.",
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Geben Sie die Lösung als Zahlenpaar $(x\\,|\\,y)$ an.",
+          "type": "input",
+          "solution": "(2|-5)",
+          "alternatives": [
+            "x=2;y=-5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2019-P6",
+      "part": "P",
+      "number": "P6",
+      "points": 4,
+      "category": "Funktionen",
+      "text": "Gegeben sind eine Wertetabelle ($x = 0, 1, 2, 3$; $y = 5, 0, -3, -4$), die Graphen $p_1$ und $p_2$ von zwei verschobenen Normalparabeln und drei Funktionsgleichungen: (A) $y = x^2 - 6x + 5$, (B) $y = x^2 - 2x + 5$, (C) $y = x^2 + 4x + 5$.",
+      "images": [
+        {
+          "name": "2019-P6",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Welcher Graph gehört zur Wertetabelle?",
+          "type": "choice",
+          "options": [
+            "$p_1$",
+            "$p_2$"
+          ],
+          "correct": 1
+        },
+        {
+          "id": "b",
+          "question": "Welche Funktionsgleichung gehört zur Wertetabelle?",
+          "type": "choice",
+          "options": [
+            "(A)",
+            "(B)",
+            "(C)"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "c",
+          "question": "Im Schaubild fehlt der Graph $p_3$ der dritten Parabel. Zeichnen Sie ihn ein.",
+          "type": "none",
+          "solution": "$p_3$: $y = x^2 - 2x + 5 = (x-1)^2 + 4$, Scheitel $S_3(1\\,|\\,4)$."
+        }
+      ]
+    },
+    {
+      "id": "2019-P7",
+      "part": "P",
+      "number": "P7",
+      "points": 3.5,
+      "category": "Wahrscheinlichkeit",
+      "text": "In einem Kaugummiautomat befinden sich 10 rote, 9 weiße und 6 grüne Kaugummis. Betätigt man den Drehgriff, erhält man einen Kaugummi. Luisa dreht zweimal.",
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Mit welcher Wahrscheinlichkeit erhält sie zuerst einen roten, dann einen weißen Kaugummi?",
+          "type": "input",
+          "solution": "3/20",
+          "alternatives": [
+            "15%",
+            "90/600"
+          ]
+        },
+        {
+          "id": "b",
+          "question": "Mit welcher Wahrscheinlichkeit erhält sie keinen grünen Kaugummi?",
+          "type": "input",
+          "solution": "57/100",
+          "alternatives": [
+            "57%",
+            "342/600"
+          ]
+        },
+        {
+          "id": "c",
+          "question": "Die Hälfte der roten und die Hälfte der grünen Kaugummis sind mit Brause gefüllt. Mit welcher Wahrscheinlichkeit erhält Luisa zwei mit Brause gefüllte Kaugummis?",
+          "type": "input",
+          "solution": "7/75",
+          "alternatives": [
+            "56/600",
+            "9,3%"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2019-P8",
+      "part": "P",
+      "number": "P8",
+      "points": 3.5,
+      "category": "Statistik",
+      "text": "Die beiden Ranglisten zeigen die monatlichen Ausbildungsvergütungen im ersten Ausbildungsjahr. Technische Berufe (17 Jugendliche): 760, 780, 800, 820, 820, 840, 840, 860, 890, 910, 910, 920, 920, 920, 950, 960, 970 €. Kaufmännische Berufe (13 Jugendliche): 760, 770, 820, 820, 840, 880, 890, 910, 920, 940, 940, 950, 970 €.",
+      "images": [
+        {
+          "name": "2019-P8",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Zu welcher Rangliste gehört der dargestellte Boxplot?",
+          "type": "choice",
+          "options": [
+            "Technische Berufe",
+            "Kaufmännische Berufe"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "b",
+          "question": "Zeichnen Sie den Boxplot der anderen Berufsgruppe ein.",
+          "type": "none",
+          "solution": "Kaufmännisch: Minimum 760 €, unteres Quartil 820 €, Zentralwert 890 €, oberes Quartil 940 €, Maximum 970 €."
+        },
+        {
+          "id": "c",
+          "question": "Vier weitere kaufmännische Azubis verdienen 800 €, 850 €, 900 € und 950 €. Wie verändert sich der Boxplot?",
+          "type": "choice",
+          "options": [
+            "Er verändert sich nicht, die Kennwerte bleiben gleich",
+            "Der Zentralwert steigt",
+            "Die Box wird breiter"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "id": "2019-W1a",
+      "part": "W",
+      "number": "W1a",
+      "points": 5.5,
+      "category": "Trigonometrie",
+      "text": "Das Fünfeck $ABCDE$ besteht aus dem gleichseitigen Dreieck $ABF$, den beiden gleichschenkligen Dreiecken $AFE$ und $FBC$ sowie dem Drachenviereck $DEFC$. Es gilt: $\\overline{AB} = 3{,}4\\,\\text{cm}$, $\\overline{BC} = 7{,}0\\,\\text{cm}$, $\\delta = 118{,}0^\\circ$.",
+      "images": [
+        {
+          "name": "2019-W1a",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Berechnen Sie den Abstand des Punktes $D$ zur Strecke $\\overline{AB}$.",
+          "type": "input",
+          "solution": "8,9",
+          "unit": "cm",
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "2019-W1b",
+      "part": "W",
+      "number": "W1b",
+      "points": 4.5,
+      "category": "Trigonometrie",
+      "text": "Ein DIN-A4-Blatt ($29{,}7\\,\\text{cm} \\times 21{,}0\\,\\text{cm}$) mit den Eckpunkten $A$, $B$, $C$ und $D$ wird entlang von $\\overline{FG}$ gefaltet. Dadurch entsteht der Punkt $A'$ auf $\\overline{CD}$. Es gilt: $\\overline{AF} = 13{,}3\\,\\text{cm}$.",
+      "images": [
+        {
+          "name": "2019-W1b",
+          "mime": "image/webp",
+          "data": "UklGRqQLAABXRUJQVlA4TJcLAAAv70JMAPfAJrJtJ6vj16n6xn8VCBYQQJV6ZGBDUSRJTZvhiZfkEgM4AA3pjwwURZIaDbls5EXxQkCMROklBEHMf8D/JxcO3gW+ldLAUQYSRAb1vSnUQcQu9STOBRbc0UAwgds/dFwhtAC2ylAYt20jSeq/7Flkc828I2ICCBqlZYRa/Ypbm2CYsAIZ6Z4sr0mao2SRpiYlK723e05/Cbg063q7bdtuG9m2WvPHMHs8Pubz//9PiwAIYAIdMx+K6P8E+LZtq45k27ZqBcZgDKCDoF+AQYf//0+TFBYdTFKycYvo/wT47f9v/9/3CgBjxyUA+kzEfhffZBWatKEL0vhBGt/F0b7xmt/k/1Qk2bIiY5EkK7YfiUV+le1XbLRhkKQN4weM1zzpEoCs2PLfApCVSwC2b6yY1ZFLXZyLRZ4wfpBsmg1ZkRHYyJbV95XxXdClLt5hvObJ2AV3W1YkKzaSxm9fV8YXSbJikGw451KRJ2wYfI/+GmEUNmTFV+MB/CMMnq3QPGm8/mzMIsYXybPGb2dcKvKMDeMbzPgueDp2caZC86xLXZC0f//qqhg87VKRJNkwSLpU5CkaP0gb9FdXxH4XdAmA5m7MimTDxh90CcDgV9e7bRi8oFNLzerLLg5+2V3U/2bDreOJw3vP84Z3n6cN7z/PGjaQ6U4eNCwhjxnWkIcMi8gjhlXkEWvjMxRxqN9jFTcxHq9jhohD/cgYj9cxGTDeIE3AdcbjuMh5gPFZKrBdPuNxXOQUXZBkBdDFj0kPcF0FsJGkDXN0QZIVQBdLi8A4ZXxWV68C2EjShrnIBow3SAtw3W8eXXDf/TYP2YCxMhuAIm+F8eiC++63udiA7Q1SAXCDv1AkJz7DBmwLq/jTYztjQ5EXL6JITn3KJXTxBikAfrnit9+huQiX0MW6InTEuBPGQ3MZbMjqHXL7cJO/kdUq2JDVsmzIyvgiT7h09SqyWojx2N4iNw+3+QdFLsN4bMuq6MIl6FNdXLuGIhdiA/R75NbhRn/RxTJsgF5WhCYbuji6/hFdfIIWXjEbsiKNz+oLpKHIC1TRBekS9H1oKHIhxmN7TiqyWobx2BblEjRJNnRxGyqyWkhDVs+J8dDLaMhqUcZn9WJ8VrfBeOh1uIQunhNGFLkIl9DFohpO6tvAiCKX0YCND4rx6OLA/SZnasDGNbt0povbYDy6OHC/yakqMPiksAHYXlxCmakCg4s2PivuGp/VbWADsL24hDKT8UAXzworTk5kPNDFqhq62HMJ+j6w4uQkJwd/uB5k3dOcMOLk4KpdguZhQxf3gax7mlOe2PjGgsx8YuO6jc/qyPis7sS6q/URG7o4cgl6fvu/////dvZ7hjaOgzrOsiXgh0kZGYfni3jh14HIMwYq9w9FecLw1/uHX8jzhV9z8/CN8GyB77l1uEB5snAxNw6XyXOFJcA18lCBa7lruE4eKdyQe4ZbyAOFm3LLzi7a+NEBN2ZWw81nNfwgMxr4UeYz/DSzGc514A6ZyXCfzGO4VyYxcL9MYbjnKQz3zfyFe2fyAvfP1IVHnLrwmExb4FGZtPDATFl4aOYrcK7DwzNZ4QkyU4GnyDyFJzlP4WkyR4EnygyF58r8hGfL5ATOdXjGzEx4zsxLeNZMSuBch2fOjITnznQEnj2TEZ7/ZIQjZCICx8g0hMNkEsKBMgOBcx0OlhvUcHI8ag0nx0/B4TL3gAPmBg2+vV2Db1+AQ555cNDMOuCwmXNw5Mw4OHZuznv9tB3rd4BzHY6fe/NvN2/X4KXl4rmE3SL/alA6uABy7WIXfOsOEqicQnds2DhNApVTGJ3ctgQqpzA4uXAujbkSqJzC2OS6sWY1WULnlLHJdbMBu0XOE+ic0JnYBd+6rwQqpzAwuWo2bPwJH12TQJN2DeOSm5dA5RSGJdeMcSwjgcopdKVmtY6EzimDkktmA/aLXEKgc8KY5Iq9f5oEKqcwJGlAApVTGJFcsJYVSeP1QhKonEJDXBp8jV2sJIHKKQxHLpcN204tci0JnVOGIzUIdE4YjVwsxrETB5eTQOUUumG8JtmyWlEClVMYilwsugSgSK4pgcopjEQu1rvXkUDlFAYiXUjonDIQKUOgc0LtEqicwiikDglUTmEQ0ocEKqcwBilEAod7vRqjULuEo0FnlBHIRWrYHR8jcCTojTAAuULGD+7GrD5FAoehOgrnJ9fHpcHD2MXHSOAIP/i6OAqnJ5fHhu2oFvlBEtgdC5ujULsE9kWLFM5Nro5L4yh28WESdsTy9ijnJheHxo+9mBU/TmAvlEk4Nbk4ZMOu5g8PIYE9sPrVH4U79/5BJPApNqyQwnlJORL4xItaKZyWtCOB7ZIt0iKFs5JLVIv8YAkfSNbRI+Ws5BIBGB8s8IFXs4T7RtL4Lj5XAlu9qJbCKck1+tHxJLAN7VI4I6lIApv8Xi+FE5KOJLCKf1IwhdolrGDTSimnI5fH/C4vQuBjdEo4G6lJAu9omsLJyBWxASfLhUhguzRL4VzkgpBxcN/8fikCvDb5mSTNUrg99aok8Arr8+urWgonIlfkJ44vYcNXxZQTka4k63Jlb4VwHjJHKdyXBmT1Uov8JlA4CbkaNSvaoK9SqqZwDnItXNIkbdAXhfIpnIJcChs2krRh+05QTkEuCM0f6gqlccLt0Dts5V8XiMopHE8uBGMXO4y4IlkTOqdwOLkQLas9G65PEuicwtHkOvzMa5JA55TaJdA54VhSktcmCeRVOIVDSUeyKIvJYl4tUziSVCewKD1TOJCUJavhq590TaF1CSQ/Q92Uw0hD8pEEBFI34SjSjx9L2OT1onMKB5H2BOBVOYVOJVnABj8BAp1TOIJ0ByBJoHMKB5B+ZDt+zdfQOeUAUpTXCn7NQuicUKjkDQt4m+VQOYW9SUHyBgiLsxoqp7Azqcbrix8LlmdLqJzCvqQZC9dlc6icwq6kIcmKfJLOKX1K8iafhs4JO5KW7Bcqp7AfKVMClVPYjbQpgcop1C6ByinsQwqV0DllH9KoQOeEXUijEqicwh6kUglUTqF2CVRO4WPSqgQqp/ApqVVC55RPSa8CnRNql0DlFD4izUqgcgqfkGolUDmFD0i3EqicwnZSroTOKb0LdE7YSuqVQOUUNpJ+JVA5hW2kYAlUTqF2CVROYQPpWELnlA2kZIHOCeukZAlUTmGVtCyByinULoHKKSyToiVQOYVF0rSEzimLpGqBzgmjYwtuUgKVU3gnI5J1eJsSqJzCGxmRrME7lUDlFL6SEckyvFkJVE7hCxmRLMH7ldA55RLgLQt0TlBlRPIGb1oClVNQGZF8gfctgcopKCMSEW9dApVTGBMB8O798gvwyJHAB2C/i+rYJBJ/5Vm+/f9dZ5ewq582l7CrP1YExi2zASez2t1fONyeFxtwMqu/XMThNpMNQJE3zHhA89X4qdDFw2I8oPlq/FToYp6KPz22+2UDiuSh+3WGwdcG6GfFBhTJQ/frDIOvDdDzROiIcb8iiuTMRy5hPCsRRXLmI5cwprEhK+OLvFs2QPOJswGan66iC5eg71ZFVmuwAdujUpHVGmzANk2EJhu6uFkNRS7BJQw+qg1FLsElDM5qQ1ak8Vndri5mO9z4tHQx2+HGaSu6IF2Cvmku4TWreQD9yLiE16zmAfQkLkGTZEMXd6vI2QZ3I7A9K0XONrgbgW0O47N6MT6re1WR1cuu8TMxoosHpSKrl13jZ2JEF1M0nNT3ygboVVQU+aDYAL2KiiJncOlMF7eKEVktI6sHhRFZLSOrGYzPirvGZ3WvjEeRa2go8kkxHkWuoaHIGRq62HMJ+l6xAhg7NmAmlzD4qFYAY8cGzOQSBid0CZqHDV3cK9qAk0VOYwOyelZoA04WOY0NyGoG47M6Mj6rm0W6tJMVJ4w4ufFxdWknK04YcXLjjA1dHLkEfbumPjH4rJ8Y/L//v/3/7f//hQ8A"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Berechnen Sie den Flächeninhalt des Vierecks $GBCA'$.",
+          "type": "input",
+          "solution": "239,3",
+          "unit": "cm²",
+          "tolerance": 1
+        }
+      ]
+    },
+    {
+      "id": "2019-W2a",
+      "part": "W",
+      "number": "W2a",
+      "points": 5.5,
+      "category": "Körper",
+      "text": "In einer regelmäßigen fünfseitigen Pyramide liegt das gleichschenklige Dreieck $BCM$. Es gilt: $\\overline{BM} = \\overline{CM} = 8{,}0\\,\\text{cm}$, $\\varepsilon = 48{,}0^\\circ$. $M$ halbiert die Höhe der Pyramide.",
+      "images": [
+        {
+          "name": "2019-W2a",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Berechnen Sie die Höhe der Pyramide.",
+          "type": "input",
+          "solution": "11,57",
+          "unit": "cm",
+          "tolerance": 0.1
+        },
+        {
+          "id": "b",
+          "question": "Der Punkt $M$ bewegt sich auf der Höhe der Pyramide. Wie groß ist der minimale Flächeninhalt des Dreiecks $BCM'$?",
+          "type": "input",
+          "solution": "14,53",
+          "unit": "cm²",
+          "tolerance": 0.1
+        },
+        {
+          "id": "c",
+          "question": "Wie groß ist der maximale Flächeninhalt des Dreiecks $BCM'$?",
+          "type": "input",
+          "solution": "40,3",
+          "unit": "cm²",
+          "tolerance": 0.2
+        }
+      ]
+    },
+    {
+      "id": "2019-W2b",
+      "part": "W",
+      "number": "W2b",
+      "points": 4.5,
+      "category": "Körper",
+      "text": "Ein zusammengesetzter Körper besteht aus einem Zylinder (Durchmesser $6e$, Höhe $e\\sqrt{3}$) mit aufgesetztem Kegel (Öffnungswinkel $60^\\circ$, siehe Achsenschnitt).",
+      "images": [
+        {
+          "name": "2019-W2b",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Zeigen Sie, dass für das Volumen des zusammengesetzten Körpers gilt: $V_{ges} = \\frac{35}{3}\\pi e^3\\sqrt{3}$.",
+          "type": "none",
+          "solution": "$V_{Zyl} = (3e)^2\\pi \\cdot e\\sqrt{3} = 9e^3\\pi\\sqrt{3}$. Der Kegel hat den Radius $r = 3e - e = 2e$ und die Höhe $h = 2e\\sqrt{3}$, also $V_{Ke} = \\frac{\\pi}{3}(2e)^2 \\cdot 2e\\sqrt{3} = \\frac{8}{3}e^3\\pi\\sqrt{3}$. Summe: $\\frac{35}{3}\\pi e^3\\sqrt{3}$."
+        }
+      ]
+    },
+    {
+      "id": "2019-W3a",
+      "part": "W",
+      "number": "W3a",
+      "points": 5.5,
+      "category": "Funktionen",
+      "text": "Die nach oben geöffnete Normalparabel $p_1$ hat den Scheitelpunkt $S_1(2\\,|\\,2)$. Die nach unten geöffnete Normalparabel $p_2$ hat mit der x-Achse die Schnittpunkte $N_1(-2\\,|\\,0)$ und $N_2(2\\,|\\,0)$. Die Gerade $g$ mit der Steigung $m = 2$ schneidet beide Parabeln ebenfalls im Punkt $T$.",
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Berechnen Sie die Koordinaten des gemeinsamen Punktes $T$ der beiden Parabeln.",
+          "type": "input",
+          "solution": "(1|3)"
+        },
+        {
+          "id": "b",
+          "question": "Berechnen Sie die Gleichung von $g$.",
+          "type": "input",
+          "solution": "y = 2x + 1"
+        },
+        {
+          "id": "c",
+          "question": "Berechnen Sie den spitzen Winkel, unter dem sich die Gerade $g$ und die y-Achse schneiden.",
+          "type": "input",
+          "solution": "26,6",
+          "unit": "°",
+          "tolerance": 0.2
+        },
+        {
+          "id": "d",
+          "question": "Geben Sie die Gleichung einer Parabel $p_3$ an, die weder mit $p_1$ noch mit $p_2$ einen gemeinsamen Punkt hat.",
+          "type": "none",
+          "solution": "z. B. $p_3: y = -x^2$"
+        }
+      ]
+    },
+    {
+      "id": "2019-W3b",
+      "part": "W",
+      "number": "W3b",
+      "points": 4.5,
+      "category": "Funktionen",
+      "text": "Eine Parabel $p_1$ mit der Gleichung $y = ax^2 + c$ hat den Scheitelpunkt $S_1(0\\,|\\,6)$. Eine zweite Parabel $p_2$ hat die Gleichung $y = x^2 + 3x + q$. Der Punkt $B(2\\,|\\,4)$ ist einer der beiden Schnittpunkte von $p_1$ und $p_2$.",
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Berechnen Sie die Koordinaten des zweiten Schnittpunktes $A$ der beiden Parabeln.",
+          "type": "input",
+          "solution": "(-4|-2)"
+        },
+        {
+          "id": "b",
+          "question": "Zeigen Sie rechnerisch, dass die Punkte $A$, $B$ und $C(0\\,|\\,2)$ auf einer Geraden liegen.",
+          "type": "none",
+          "solution": "Gerade durch $C$ und $B$: $y = x + 2$. Einsetzen von $A(-4\\,|\\,-2)$: $-4 + 2 = -2$ ✓."
+        }
+      ]
+    },
+    {
+      "id": "2019-W4a",
+      "part": "W",
+      "number": "W4a",
+      "points": 6,
+      "category": "Wahrscheinlichkeit",
+      "text": "Beim Würfelspiel „Augensumme 4 gewinnt“ wird gleichzeitig mit zwei Spielwürfeln geworfen; die Augenzahlen werden addiert. Gewinnplan: Augensumme gleich 4: 4,00 €, Augensumme kleiner 4: 2,00 €, Augensumme größer 4: kein Gewinn. Einsatz pro Spiel: 1,00 €.",
+      "images": [
+        {
+          "name": "2019-W4a",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Berechnen Sie den Erwartungswert (für den Spieler pro Spiel).",
+          "type": "input",
+          "solution": "-0,50",
+          "unit": "€",
+          "tolerance": 0.01
+        },
+        {
+          "id": "b",
+          "question": "Auf einem der beiden Würfel sollen die Vier, die Fünf und die Sechs entweder durch drei Einsen oder durch drei Dreien ersetzt werden. Wofür soll sich der Betreiber entscheiden?",
+          "type": "choice",
+          "options": [
+            "Drei Dreien (Erwartungswert −0,17 €)",
+            "Drei Einsen (Erwartungswert +0,17 €)"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "id": "2019-W4b",
+      "part": "W",
+      "number": "W4b",
+      "points": 4,
+      "category": "Funktionen",
+      "text": "Im Querschnitt einer Skater-Rampe sieht man die geraden Teilstücke $\\overline{AC}$ und $\\overline{BD}$ sowie das parabelförmige Teilstück $AB$. Die Punkte $A$ und $B$ liegen auf gleicher Höhe (1,00 m) und sind 4,00 m voneinander entfernt. Der tiefste Punkt $T$ liegt 20 cm über dem Boden. Die Punkte $C$ und $D$ liegen auf gleicher Höhe (2,60 m) und sind 8,00 m voneinander entfernt.",
+      "images": [
+        {
+          "name": "2019-W4b",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Bestimmen Sie eine mögliche Funktionsgleichung für das parabelförmige Teilstück $AB$.",
+          "type": "input",
+          "solution": "y = 0,2x^2 + 0,2"
+        },
+        {
+          "id": "b",
+          "question": "Bestimmen Sie eine mögliche Funktionsgleichung für die Gerade, auf der das Teilstück $\\overline{BD}$ liegt.",
+          "type": "input",
+          "solution": "y = 0,8x - 0,6"
+        }
+      ]
+    }
+  ]
+}

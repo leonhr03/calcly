@@ -1,18 +1,23 @@
-import { useState } from 'react'
-import './App.css'
+import { HashRouter, Route, Routes } from 'react-router'
+import Header from './components/Header'
+import Home from './pages/Home'
+import ExamPage from './pages/ExamPage'
+import NotFound from './pages/NotFound'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <main className="app">
-      <h1>calcly</h1>
-      <p className="subtitle">React + Vite</p>
-      <button onClick={() => setCount((c) => c + 1)}>count is {count}</button>
-      <p className="hint">
-        Edit <code>src/App.tsx</code> and save to test HMR
-      </p>
-    </main>
+    <HashRouter>
+      <div className="min-h-screen bg-white text-zinc-900 dark:bg-zinc-950 dark:text-zinc-100">
+        <Header />
+        <main>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/exam/:year" element={<ExamPage />} />
+            <Route path="*" element={<NotFound />} />
+          </Routes>
+        </main>
+      </div>
+    </HashRouter>
   )
 }
 

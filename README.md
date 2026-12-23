@@ -2,7 +2,7 @@
 
 Eine React-Web-App zum Üben alter Realschul-Matheprüfungen. Auf der Startseite wählt man einen Jahrgang aus und bearbeitet die Prüfung als Quiz – ohne Login.
 
-> **Status:** Das Projekt steht noch ganz am Anfang. Aktuell gibt es nur das Grundgerüst (React + Vite + TypeScript). Die Features unten sind geplant.
+> **Status:** Das Projekt steht noch ganz am Anfang. Aktuell gibt es nur das Grundgerüst (React + Vite + TypeScript + Tailwind CSS). Die Features unten sind geplant.
 
 ## Geplante Features
 
@@ -19,7 +19,7 @@ Eine React-Web-App zum Üben alter Realschul-Matheprüfungen. Auf der Startseite
 - [React 19](https://react.dev/)
 - [TypeScript](https://www.typescriptlang.org/)
 - [Vite](https://vite.dev/)
-- CSS
+- [Tailwind CSS v4](https://tailwindcss.com/)
 
 ## Voraussetzungen
 
@@ -54,11 +54,18 @@ Die App läuft dann unter [http://localhost:5173](http://localhost:5173).
 
 ```text
 .
+├── public/                 # Statische Dateien (werden 1:1 ausgeliefert)
 ├── src/
-│   ├── App.tsx         # Hauptkomponente
-│   ├── App.css         # Styles der Hauptkomponente
-│   ├── index.css       # Globale Styles
-│   └── main.tsx        # Einstiegspunkt
+│   ├── assets/
+│   │   ├── icons/          # Icons
+│   │   └── images/         # Bilder
+│   ├── components/
+│   │   └── Header.tsx      # Kopfzeile mit Logo und Navigation
+│   ├── pages/
+│   │   └── Home.tsx        # Startseite
+│   ├── App.tsx             # Layout (Header + Seite)
+│   ├── index.css           # Tailwind-Import und Theme
+│   └── main.tsx            # Einstiegspunkt
 ├── index.html
 ├── package.json
 ├── tsconfig.json

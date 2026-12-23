@@ -1,0 +1,559 @@
+{
+  "year": 2015,
+  "tasks": [
+    {
+      "id": "2015-P1",
+      "part": "P",
+      "number": "P1",
+      "points": 4,
+      "category": "Trigonometrie",
+      "text": "Im Dreieck $ABC$ gilt: $\\overline{AC} = \\overline{CE} = 9{,}2\\,\\text{cm}$, $\\alpha = 64{,}0^\\circ$, $\\beta = 40{,}0^\\circ$.",
+      "images": [
+        {
+          "name": "2015-P1",
+          "mime": "image/webp",
+          "data": "UklGRnIFAABXRUJQVlA4TGYFAAAvIAJhAA8w//M///MfeBQFbdswKX/a3R+AiJgAsnoZHKYOt7b2tg1xNABHcLan8MEIHkOl0wDgBtzAHIVWxZIjKEtllkgdEvic/1+/IOciov8TQDcCJUmyYtpYhAmfNGWtQLpSQmUN4EiQViKSiCuZyM18wnRXZVWlARH9D3hRfY1MxwsHkRfiAy9k2gtj43ywgPDvN+N8MPZDpuGD+MALB5EXTMcL4v/hiR7/9/irBf3Y45sW/FWPP7OD/Bo9/u6g32sP6WBfuIPH1z0yG0TEs4c1yHDtIecJYdyD8jgjFNHDjwtCYMcVwdAectwQhEcP5GlHIBE9/HQgELAe76cTAQf3oMMEBAzIs/xSIHr4WXkJ8NFDzuqLAe5BZ+1FALJHHPUXEvi7hx6NSwByNC8OcA86SbgYgM8efpCvCsB66EG5CgDpwQf1ygAoWyDO2ZVefs6vSADWQ8/FLQC89aBzeXMAyB5xinCzl/ewU3zX13sPPiV3edEpvfML2SMO2Z0uf/fQQ35HvqQHH4pBvKgH8kwO/PLsYUcIA7voER7pRXrwERnJhbIF4oSO+Oo97ISN6Ko95ISPkJdHD+SBGMY1DuTQr97D9hOGdn3vwft5rFfqgdwuY7lFD9+uY7599JDtNqYbb/cx8ko9kLtjErdnD9udE79pD9lMmNiNe9BmnukNnz18r8zkbnt1xnftIXttRnfuQbnVZ8gboodvjWncrYduzanf33rQTsLU7siNPNdB9PCNMpeB9XjfqHMecA/aaHMaIHvEPp8jB3/30H1RiIHsy4IPuAdtIxRsgOzx3MUVHVkP3SUVGUkP3qUVHlG2QGyyCg19k1eQI+uhm6IUI+nx2JQlHyF7xBZCyYbew7ZwTYfvPXiL1GRIPZA7tMbj2GE1GnuPjx1eQw6lB++IYgypB3JDFn387GHrhKKNtYesc1XHvC5VGVMPfC5rlSfew5atShPtIcteRY4fPZCrUY5J9PDVLPvEFgllm2iPt0Wu64R6INekLrPo4Wta59lHD1mzOs24B615HTlBLsVCzKLH30u54DPtISuEBZtxD1rhFZ0hezwXZEWm1kMXdIWnsmArNOUelHVfQc4QPbweSzG1HlrPJZ9Kj0eZsGRTZI+o8prOvSprMrce71Vd4zn3oKqt0RzZI4q+hpx7j49iLMZcenAxF31ONcKizZE9niVe1YL10JKsSkF6cElXuUA98FmxVap4D6v4KrKglViOgvR4VHLZC8geMScsW8V72JzXtaI93uayLhXqgZzqOpdiautU8h4fU19HVn7u8e00NkTlS4/MWW7wUnQg/D2h5wYrMHRmRwQy4fcNWuKJ8AYpKGhGRwz4HCs+17nmMz/hgI0Ntk41nemJAGTskHVkiWd8IgHKoYURECVEDx86wG3PpwQANjIA7PasprNKHr9klAIotqeV3/E4LqCfgBy0AUy2J4XHGxCTNqUlxgcTjsuaxlO92JrtixDgfVAASEltGlX+AHhkypqmRbwBNKh00xkSHAk5swvybpNrjg0tCg8AMcgPAEcqpPjd8UxoPqveGk8sqS2lfTPIExFWSAGki6mEBwDmliIPC1QkQ9OZhe4CQN6TqwWtLwKvn9c2dLOkteBIUrW7mZYoKBGsFL1O8JqhInFVroUUqvJSS8LbdK14+ihIyCI+hxMKBPnFiomqHXXv6cVxTWhelR76lYEYq8Lt0kctFHSw8yUUvPi/TczSmHLooGQKO3wdUREULlgWGQu48wO+WJSGwoljScTd8+j9k0BhU4sJaqYw2kPgzg+gEJQ7Z5wvTD1jScS5hb8yURpKY8zR6LAEJVMY8E1FPULBi388AA=="
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Berechnen Sie den Umfang des Dreiecks $EBC$.",
+          "type": "input",
+          "solution": "27,9",
+          "unit": "cm",
+          "tolerance": 0.1
+        }
+      ]
+    },
+    {
+      "id": "2015-P2",
+      "part": "P",
+      "number": "P2",
+      "points": 4,
+      "category": "Trigonometrie",
+      "text": "Das Viereck $ABCD$ ist ein Quadrat. Es gilt: $\\overline{AE} = 7{,}8\\,\\text{cm}$, $\\alpha_1 = 34{,}0^\\circ$.",
+      "images": [
+        {
+          "name": "2015-P2",
+          "mime": "image/webp",
+          "data": "UklGRoYDAABXRUJQVlA4THoDAAAvzUF6AA8w//M///MfeKAjbZsjSWnkmH2EOQTSIo/CEdZE84+JtyaaugHSJnLXIrDyBqSxoiwip6MiyClSfEZ1V2X+32oZ0f8JAK955LHPZn+D5LVLs78gOdwy7pzkajTOVI7sjBMOqTAO+ZGVo0F2xknluBp5DreMOwfna5dmf0Gyz2Z/gwQw4H3w2u9IYRDAKS/999J/L/33hM7Z7n404tHH2cX9aMSjrLPd/ajpQ4sQDZUnEE2FJycaQaQZiAICzQRPU3ikwrIMgLAEAJVkwi2agpsoHFJxgcRhweMWkeMWcBOB41/gFjyF/AOAxNqFpXCyEIpINCMDQCWQirQoBBaIi0TgALeYCSJgAch/BDMgFRgCQQVwAEYCAwAOmL0+tzCXZ9XqiwvsryD65iMAQz2Fqs1gZdHmiOKapG1eE7XVNUGZAY9f5ZWNq6yymaiuEl0G66sqv6GoGonShqQqb4iaDDYGTZ5o3OI1pS1WU+YRbBVFwyZUPeO2oicR5W1JjWB7VDMQhQZBzdTAq8kNrBYBz9BCtIQWqEomotKk6JDaJOkY0DTqCERTm6CjtPEqpPJYtLUqXCNRMTVC1VB4pLYqCixaJwWOKDaLCuZmoZ/UZr6fBY9rZ/vFdtJvJqrtUHsZdCy9XI/UKxLNPWKv2iN0MuBxXXyn2MV2mrtIp8pj0Ld28Z1Kl5Fo7pS61E6xh0Hn0MMTjb18j9TL9sg8Br2lg++G2m7sV9olotwvNRP0j80GolFBaJYU+GZZgW0l4Bk0SKugAbXRRJRVlDYClanNoCO2CUSTjtCm6PBNpPIM0GmbBCXSZFKC2qLwSNVSGlhoTQ0c0aQmNihqwjapavw2Cx6nx26LemTbrAd1i/zPY5OissVFRWlLDDyzprilekVhg4Emv8HB0kRVdsMMUSQbKo+BKtRVDkBVVFZFZWnVDKCQVGVxjYGysMYvEseoza+Ztdk1Vd4HoiJZYTC8xeIxfK0L9dQId11ZOZWOBIoM55SlEwb64glPEE6MgP/rT3iGBAx//KjLn8iAfPyzLntMsLQUA4McGxnw5ZFE8cWRzCM4YVV9thg4PlqEY2CYOK4tMseHMLgGDgOD60T7HSkMeB+mbpHsKtGVwd8k+UA0GXxF9MP9ZzbyAcnu6n6UD8bsKslIdS6ZZsD9ZzIOM8fukigb8D5EAQ=="
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Berechnen Sie die Länge von $\\overline{CE}$.",
+          "type": "input",
+          "solution": "5,84",
+          "unit": "cm",
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "2015-P3",
+      "part": "P",
+      "number": "P3",
+      "points": 3.5,
+      "category": "Körper",
+      "text": "Ein Kegel ist teilweise mit Wasser gefüllt. Dabei nimmt das Wasser die Hälfte des Kegelvolumens ein. Dieses Wasser soll vollständig in eine quadratische Pyramide umgefüllt werden. Es gilt: $d_K = 20{,}0\\,\\text{cm}$, $h_K = 30{,}0\\,\\text{cm}$, $a = 16{,}0\\,\\text{cm}$, $s_P = 24{,}0\\,\\text{cm}$.",
+      "images": [
+        {
+          "name": "2015-P3",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Berechnen Sie das Wasservolumen.",
+          "type": "input",
+          "solution": "1570,8",
+          "unit": "cm³",
+          "tolerance": 2
+        },
+        {
+          "id": "b",
+          "question": "Berechnen Sie das Volumen der Pyramide.",
+          "type": "input",
+          "solution": "1805,7",
+          "unit": "cm³",
+          "tolerance": 3
+        },
+        {
+          "id": "c",
+          "question": "Läuft das Wasser über?",
+          "type": "choice",
+          "options": [
+            "Ja",
+            "Nein"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": "2015-P4",
+      "part": "P",
+      "number": "P4",
+      "points": 4,
+      "category": "Wahrscheinlichkeit",
+      "text": "In einem Behälter liegen 20 Kugeln. Sie sind rot, blau und grün gefärbt. Es werden zwei Kugeln gleichzeitig gezogen. Im Baumdiagramm (1. Zug: rot $20\\,\\%$, blau $\\frac{3}{10}$) fehlt eine Wahrscheinlichkeitsangabe.",
+      "images": [
+        {
+          "name": "2015-P4",
+          "mime": "image/webp",
+          "data": "UklGRuYDAABXRUJQVlA4TNoDAAAvP8FQAA8w//M///MfeJBjbXsqN+GUXsJsIdOFFVhJdpCWNeHOWAW1lDCDVhCGW+UMGGZ0LEvn+ML//Z8Zioj+O3DbNpK093q8mJntEXj6gryx3uyARo9GpJFWF4mFoT15GrM0IgtDayuexiyNWLJ1UN7SCKutf7vMotg0KoamGK3CYKaiMLgl/WvmJ8xv6V8zz1hjshnHGFZo7anfUjYOY1F+gonV4SKosblKoeZpDafexJeI7eAZ5oTa1U/MSetGkdXuLa0fPaX1S4/1c9SJCKCTJcTmgUPpbBSUTpLgpZFI52wWVE6WsCQNbaqxURI0TpLwHR/K1fvjNE5RwJ2oQNjtAnfKAu4kCQVt8lqEd3kScIKC7QAnARTMOOAEBeMAJyQgFOD0WgI4QcEop2LtfAR+2cms2yQN3tcTNJ7RPvzIa//Wutr7WVAYO/rj0yynUm4XJIoZ/4lU7y0TVxf3/YXE4ZG3Lzhd4Ik39zlN0bFwzjsO3hSew+EjP1hc7BUv83p+2+rlQ46WD3Vp+dBQxWwjgZYPJZUiFLmsgtXREo4ure6eZSl5iVZPJ5ZiaMp3mtKlKbMqheaMQi9hKU91+RDLGZBqzoC1JFLNtUZQuQSdSx+wUhLqHBABcwa14utjl1oZ1hghCli8zmqVHHFswpx+Vqs4jIjkQ90arZFMEBjW9yE2I+ZD+NAXkXwoYdyW8yF46NsD5EMO5GiS86GxSgTUqbK3shOjnK8mMR+Cn66KT67ha7O8/82I+ZBgkygkAroJkA8NwR9C8qEu+P/K+ZBu7igy1u5n7ynbfYOxvx/pR1jv67WTrl/WjXZwKWmFbpVZBIftxTLqjt6EVkgNaIWgwEnGBrRCt0o7qQdeV2V/1g/kDe1KLSRaoRb0Exejuiqw+VwvuMwSbKYJiSYEmjCkCV2a4LJamJSNeD4kG/F8SKx39fnQUCc00tUJJaJRnw/Z+oyC3Ro3sdoCz3ZY5EkajoWZoPGM9uEHjbzbADug0aMRaaTVRQLoo/kQwH8wH0L4CuZDCKfAfAjaJOERgghk9BizkIIBzf8R4zukYCDJjkfbfQIUFMAYUWYBBUU2ehjZOAsjGyPez5OooMgV3lsY4Dqxgq7Ub2GAgl6BFa7vKZCMQUVQBmp7KrdIXAcgGAsdjrZOwfLS6aS7KCj+CeeTeh1Pzbi3JDSBG48mKR/CjVfFfAM0QnnJT9CI5C/PYOPVxFrHczRR1vGUPyQ8aThffk3BljYKJ5F8KJPyIXy9lLyOZ3UsS3O8q0FpRda57RQJkxRBWK+iz4dYgnEcgYaD2MSu49k4yA=="
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Ergänzen Sie die fehlende Wahrscheinlichkeit (grün im 1. Zug).",
+          "type": "input",
+          "solution": "1/2",
+          "alternatives": [
+            "50%",
+            "10/20",
+            "0,5"
+          ]
+        },
+        {
+          "id": "b",
+          "question": "Wie groß ist die Wahrscheinlichkeit, höchstens eine grüne Kugel zu ziehen?",
+          "type": "input",
+          "solution": "29/38",
+          "alternatives": [
+            "145/190",
+            "76,3%"
+          ]
+        },
+        {
+          "id": "c",
+          "question": "In einem anderen Behälter liegen von jeder Farbe doppelt so viele Kugeln. Uli sagt: „Die Wahrscheinlichkeit, höchstens eine grüne Kugel zu ziehen, ist gleich.“ Hat Uli recht?",
+          "type": "choice",
+          "options": [
+            "Ja",
+            "Nein, sie beträgt dann etwa 75,6 %"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": "2015-P5",
+      "part": "P",
+      "number": "P5",
+      "points": 4,
+      "category": "Funktionen",
+      "text": "Das Schaubild zeigt die Ausschnitte von vier Parabeln. Zu einer Parabel gehört die Wertetabelle: $x = 0, 1, 2, 3$ und $y = 1, 0, -3, -8$.",
+      "images": [
+        {
+          "name": "2015-P5",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Welcher Graph gehört zur angegebenen Wertetabelle?",
+          "type": "choice",
+          "options": [
+            "$p_1$",
+            "$p_2$",
+            "$p_3$",
+            "$p_4$"
+          ],
+          "correct": 2
+        },
+        {
+          "id": "b",
+          "question": "Berechnen Sie die Koordinaten des Schnittpunktes $Q$ der beiden verschobenen Normalparabeln $p_1$ und $p_2$.",
+          "type": "input",
+          "solution": "(7|5)"
+        },
+        {
+          "id": "c",
+          "question": "Wie heißt die Gleichung der Parabel $p_4$? Entnehmen Sie dazu erforderliche Werte aus dem Schaubild.",
+          "type": "input",
+          "solution": "y = 0,5x^2 + 1",
+          "alternatives": [
+            "y=1/2x^2+1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2015-P6",
+      "part": "P",
+      "number": "P6",
+      "points": 3,
+      "category": "Gleichungen",
+      "text": "Lösen Sie das Gleichungssystem: $\\text{(1)}\\; \\frac{x-4y}{3} = 4$ und $\\text{(2)}\\; 3(2x+y) - 17 = \\frac{x-2}{2}$.",
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Geben Sie die Lösung als Zahlenpaar $(x\\,|\\,y)$ an.",
+          "type": "input",
+          "solution": "(4|-2)",
+          "alternatives": [
+            "x=4;y=-2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2015-P7",
+      "part": "P",
+      "number": "P7",
+      "points": 3.5,
+      "category": "Prozentrechnung",
+      "text": "Das Diagramm zeigt den Wert der Aktie „Motelo“ jeweils am Jahresende.",
+      "images": [
+        {
+          "name": "2015-P7",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Um wie viel Prozent ist der Wert der Aktie von 2010 bis 2013 insgesamt angestiegen?",
+          "type": "input",
+          "solution": "62,6",
+          "unit": "%",
+          "tolerance": 0.1
+        },
+        {
+          "id": "b",
+          "question": "Am Ende des Jahres 2014 lag der Wert der Aktie 15,4 % über dem Wert am Ende des Jahres 2013. Welchen Jahresendwert hatte die Aktie 2014?",
+          "type": "input",
+          "solution": "60,01",
+          "unit": "€",
+          "tolerance": 0.02
+        },
+        {
+          "id": "c",
+          "question": "Welchen jährlich gleichbleibenden Zinssatz hätte eine Bank bieten müssen, um von 2009 bis 2013 den gleichen Wertzuwachs zu erzielen?",
+          "type": "input",
+          "solution": "7",
+          "unit": "%",
+          "tolerance": 0.05
+        }
+      ]
+    },
+    {
+      "id": "2015-P8",
+      "part": "P",
+      "number": "P8",
+      "points": 4,
+      "category": "Statistik",
+      "text": "Die Klassen 10a und 10b spielen Minigolf. Jeder Schlag zählt als Punkt. Hat der Ball nach sechs Punkten das Ziel nicht erreicht, ist ein Zusatzpunkt anzurechnen; die Höchstpunktzahl an einer Bahn beträgt also sieben Punkte. Die Diagramme und die Boxplots zeigen die Ergebnisse der beiden Klassen nach der ersten Bahn.",
+      "images": [
+        {
+          "name": "2015-P8-1",
+          "mime": "image/webp",
+          "data": "UklGRm4HAABXRUJQVlA4TGEHAAAvtcJLABcgEEjyp9psDYFAkj/VZgsEkvypNnv+A38VioK2baSYP+3diyAiJqB/UVjtQuFgGwraFBQONrdmO299O5JkSZJtW2IDqe85gND/MXuId01AeXzk+E5Xz5ugM2tcI/rvwG3bMKJu2SX7ieRItu22mcLyhfKiQBL6hoAobhLcvw2qHk+cUwBISrKXEf1HmLZtZGi7ncJfa7FkGbBk2cub52h48xz/O9jxVO/LthCcdwQpA4d6xyG2jXpXZBvIftcJF9n3UjxxEO8ssXlLF8EJsSp2CggOpfp2h1ob9arYl1H5eCkLh/PMrnMisoc+366ot8iuOiemOhaKQz76WXmogW+3miKCv/ezsocOC5uTehSbO2t/u6JC0Vl4Geds1dpLU33/cqgTqVZJbvqcbDbrwNWrwXlRFWSxC+DgI+ucfHA6hicPA9FV8eSVM7xlmmCfE4+uOsEbBJGP/vbzyapakY+uw2U5kX08rBOvrV6FitROoe8f7FovKdSpJlSxU/V5fk1+/W8GqW0qVL8A8Ga7tKlylaayXQU2/ekCUh6960Dqs80kSePB1gsMx/DpcZfvJ49frWOr/sBgi59d2so/MLTtuU2H5DqkX4CR4TL66a1wtcKTEiDKjxJgtZl8XKxtJx8XKjd5UctPJpC9LWWFqejjqXEFducnkC9leH4CsdoM2kBq20EbCJWbVUDWIvWxKorndWMVEL1JfbYpjQdb7Vp2fHjc7AXjWnCsxl+ulOQpJRmjlqnsbbmgbbqkylOUKVZ7AldgJiU8peQoH67yYap5mmqelguk7Tk9h6vs3wBSMl1SMrVtbUsjQ6PfAW1TqXIjuZIs5VX5LXnVbksCpgBf2a4CUy/larUZ+kLbDn2h8pKSgOwgddtIknQo47CK4mJ9lZKA4JD6WBUFTGk82L4H8d7YZbs4bvbIuAPnw+Nmz38AOOKSrWxXgZvsJ5C17GQ/gejthgDQ9kMAqbKTAKsMJYDaE7iCn10HpjosoW0KbU+rXK2yNDI08pO2Iz3HCdfzCc9zRZiqCEt90lSf/GPztPVmpurq2Km6KjOr4mLbWRUA6Sb6AKSf6AMQbkbht4zOr8A5pG4b0qEMmEmSBmVc7F1VpG6bSZIGZcCUBiNJ0rnWfkd9xbjL95NH9rvjLt8Xxy7bM0a2q8CU1KakH12OP35LXv94Lb9eNNfs0FxzG5KplH4BRobL6Ke3wtUKT0pXSkv5cJUPU2kr/8A8ngDL8fwE2G7QBlDZQRtItZtVQLahVUCkm5mf0c8uJQFEu0lJAAtTRUqKWmBIhzJgSoMyIGqBkSTpSO9rUrdNaVAGTGkwpHPYSJJ0WP1IngAcErD35w17f3vbZTt8JE8A6pvHLtvBd5K20li2q/jpdQCo/HQAqTaDNsBqO2gDCDeruORnFQBuRoZG/3koJXlKST+8P/x7lSu1J21TqXIjAVnLjwREbzN51WEnrzhuxmroevolOLbKDH1VpCRbYEiHMmBKgzLAFhjSkSb6IpuU9M9LfxNTGpQBUxoM6Rw2pMMqKQkg222kJICABK7+8c3jUODqmGF07DAqU+Uq21NKpkLbjeRKspQX4LfkBbgt+Xy6ej5Npa38DQhbYeohVw9Zgm0KtqWRoZHf0rbnNj2XrTJ1bB1T8QDI9hMPgGw3vLri1dQCCEcLIPwEgBwFgNyMXv2MXh0Znge7819MmiTZAkM6lAFTGpQBtsCQjnRDmiRd/U1MaVAGTGkwpHPYkA6r5eA3cnAbabuk4/Lfi3ZFmw7JdUjOwBWYLSNDI0NpK025LmC6xHYV21Je34by+razXl2tV087Xe388f3Bj5SrlCdiA6yyQ2wAtRsEoO0HAamykwB1DCWQ7eZadti5Fpx/hZFHHyKL9vtc+giXfs+oYyq7PGm7kqlVplCb8Wvy67/inEk9RN3oQXvSENqfdSb1sPpGD9pD7iG0v0aqhrWn/IBUf7lUDaopPyD0VfYQvYcdU0w135E1l7fP2kP0vso6U0w1lxM9l7dPiRucoW6sD1jcqE+KG5yhb6wP2HmjPufmfIMbr0P2dJhlf9bNeYIbr0P2VMyyv+R8K6/ney/zdXTj+jz+fSuu53sv8/W6b1yfL1CThnxM2nNRD/GFatpDPibtQZriq2TfLH0VebPElAXwtbLnsobImyXmORrgKwWzHM4E02E6XyeYxXAmmCqn8yXuvtxa2hYOl24tbQPFqN5zt3yL2y/Z77lbvt47X/Y8c3OuNcTNub7G/ZeseebmXGs4N+f6IqE9LAFwC+1J/eVCe/y034f2sATAt4j9AasGBMA3WfUBq4bcH+TX5Nd//zmeyk/sKdvIqinshKVzfGVbCmOPPrH65IseMhLUERVLsQ11nciOTx6/3squE5zPH78DdU72obxGdlVQ2VYir8rLuXptP/tqVfaSjVVX6kDywrCzD5/rawdDBcWn+x5nWaptaQd14tHBm5G8WMHBbEGXkaX2OR9yX8RD+VVnvya//v+DJcsaQpa98NdaAAA="
+        },
+        {
+          "name": "2015-P8-2",
+          "mime": "image/webp",
+          "data": "UklGRioCAABXRUJQVlA4TB4CAAAvQ8JLABcgEEjyR11iDYFAkj/qEgsEkvxRl3j+A38VyK1tN3IkNK0+iEI2oph9s0f58NBUFJiycH6aLX2BLDVmlyL6PwHHej5JNd/8QDW/Pfx3F5vKmpG33Qbjvh3TPx7pu1QGgFELh0JLYQGFRS1MiqEBhXkpAAV+4Qj9ZhHJ9xsB+tsigfTtl1JAYaWwMOkWtQBQCzgARSkGgFGLqXeOqKw5Yfoqr+rDf48ASH7kbbfBJnw/sh+P9D0YA8CohZtAS2GhFha1OMFroQG4eSkAOKphUQ6tR0Oe5E+QfF+qT0D+hED6tpJ5NUIBK4WFSreoBYBawAEoSjEAjFpMvetG8idMX+VVffjvb7uNMu7EBXXigjJu+z9Qk1vt+9nAGugT6AB7Ah1gDfT2X45X+w8XkzXU05pQLW6CSlBOSTCtc1uaONPEr/NVLM3Ema6cMwOsRc9pnbBYYcAZozQ645ylaQwGiEuyp8ZhMOCUcg68XRoaOxoUOOvUoA6dakEpLlm44tDh+iyQxTBB0kQocep0jQhcVVRiT85Ag3HKLZjo1LimK3xYqPmOLChjLChwGEn6whXuFgN7UmQpFvFLTXDuEBZN9jQo50QYX6JfkEXUIs2prmldGYueM0ANXJwhaRZUE9DONAEjzlgkuK9hgiyVzmhP086gRV47MywU27Rr866lJl7R5EwzUfHFbvOL5zMaAokCZN//8CTVfHOsJw=="
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Zu welcher Klasse gehört Boxplot (1)?",
+          "type": "choice",
+          "options": [
+            "Klasse 10a",
+            "Klasse 10b"
+          ],
+          "correct": 0
+        },
+        {
+          "id": "b",
+          "question": "Wie viel Prozent der Schüler der Klasse 10a haben fünf oder mehr Punkte?",
+          "type": "input",
+          "solution": "37,9",
+          "alternatives": [
+            "11/29"
+          ],
+          "unit": "%",
+          "tolerance": 0.1
+        },
+        {
+          "id": "c",
+          "question": "Stimmt die Aussage: „Die durchschnittliche Punktzahl der Klasse 10b beträgt genau vier Punkte.“?",
+          "type": "choice",
+          "options": [
+            "Ja",
+            "Nein, sie beträgt 3,76 Punkte"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": "2015-W1a",
+      "part": "W",
+      "number": "W1a",
+      "points": 5.5,
+      "category": "Trigonometrie",
+      "text": "Im Trapez $ABCD$ gilt: $\\overline{AD} = 8{,}4\\,\\text{cm}$, $\\overline{AE} = 7{,}8\\,\\text{cm}$, $\\alpha = 50{,}0^\\circ$, $\\overline{BE} = \\overline{DE}$.",
+      "images": [
+        {
+          "name": "2015-W1a",
+          "mime": "image/webp",
+          "data": "UklGRmIEAABXRUJQVlA4TFUEAAAvDAJLAA8w//M///MfeAzFbds4yv5r93b3jYgJIF8sp6QDKH+KQXO4sW27TuQV/hJuKa8jtfB+A4xKUClSpoxbAh5C4T3v4OGc+/AEEf2fALrVNjeilkrogcibWxIhGVMCLvLK6IIjTAF/ARiFhBMOQlfzBburcQ1E9D8Q3748aaGRLimthm1STGO6pCQNd0ouEgf4PnKnJEhODyimYZuUVoMuKQsNgKH7z8e4o6mhHTx/gfcnALG1CkziEWv9mAD+KO1DAPwIrAA0OAYDWFF6DXFvACT68l9IOgF4E9zB1aHAN6WbMIG3goteQ0oQ4KOgABECgW+7ENriHOuAEvDRKhyAQvHtjI0YAxsTf/wPjfSYXAKsGMXWxWG8hjaw0OI3FL0IuMmgXjAIFzTsLAEmMOckRr9LGIeBcWdgg9QEGAADLY6A3Kly3aHgsg1gAJiF+hBIFeHBWKUdQKvrT8KuGk+oVvFF1yyTw2eoWodPy/YFBdDK9EBVhAO0dl+zqB+laBy5iO/rakVypKJ1hNbsu9xmjZ6lhHDmUr61km5QyTCgFfwY91khllQsiyv2o99bhVpUQLCghfSY+d2W/GFzPj+h95YvNuUvG5q+D/sx09Uh2QQHF65Hy+4eyh4eaDKf5DmTxSXJy8XJ+8TPlqwuyiW4oGXjMFO7U1KHk1P52A8tVZyUupzQzH2k08xUryQSvFwFPbTE7qbE4YbmsbFPM0/8krf8nLeNdWp56qc0gh9aJMeZ1SOSNSKcxRYfW5ZEKGtFoEnbGueZpCHJIYS4pp9bTo9RzohBU9gkY6ZIUFJWkFO2CT23FA1SBiEITejhWbINSRhhTuBwSxDHMihhhaHxHZ9xdYglYUKcwz2hVbBF4ZEAjXLGjIpnmBJdGRzdGS2qnm5SkJABjfWcmU+2xEYOxzinxcQFNSm2cqChnTRD6tu2RAhJHOlZLX/ZFBlZ0ACnzYA4xSGBlcaBndYC6mQH+QlpUHdPnNnDI+6RyG5ObG7xdg+5VyLUuzOnV73kEichk509tSVDPeQcqVAf506f+LdLfCuXfTu3+dS/XOQi5EI9PXvmik88I5s9nN08EmAfeVY21LHTp0MDwyk2IZ3tnt9Su5PskQ81uWCaEiGvmKuAzV3QTI1AnWQRCqBGL5mZ2yvGKGGDS5rxb2x5yfizBHr+pWaeP4+JW44ELeFjxy5pxgqxm44DUgI9cdU8CTg0/HJaVXzaGDXtpMHupwMBvQb67AAVzTQKyHMA0Bp+cl17Ct6LQf30XPQOdg30sV++KJsPfWnBHZA74aVhFfG94+VNWUtbAbqPS4qgNwb9vMvmTYC3NSYRuS0AKOPbLm03jXOEroxQ0GKYP7MqmyIjJMWwEYyLYRWsFcOFQA9RMfQ7wYsh/n8IRwL9Q0ZzWYFDw67ACZi+U4GDKuT1aDsa/UtGc2hpVoFW4ARMP6iA2yx9fEvzXHj9Q0azWYFDQ/wfBgA="
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Berechnen Sie den Winkel $\\delta_1$.",
+          "type": "input",
+          "solution": "34,8",
+          "unit": "°",
+          "tolerance": 0.2
+        },
+        {
+          "id": "b",
+          "question": "Berechnen Sie den Flächeninhalt des Dreiecks $EBD$.",
+          "type": "input",
+          "solution": "22,1",
+          "alternatives": [
+            "22,05cm²"
+          ],
+          "unit": "cm²",
+          "tolerance": 0.1
+        }
+      ]
+    },
+    {
+      "id": "2015-W1b",
+      "part": "W",
+      "number": "W1b",
+      "points": 4.5,
+      "category": "Trigonometrie",
+      "text": "Von einem rechteckigen Blatt Papier wird entlang der gestrichelten Linie ein Stück abgeschnitten und an anderer Stelle angelegt (siehe Skizze). Es gilt: $\\overline{AB} = 6e$, $\\overline{BC} = 3e$, $M$ ist Mittelpunkt von $\\overline{CD}$.",
+      "images": [
+        {
+          "name": "2015-W1b",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Bea behauptet: „Das Viereck $AEFG$ hat den gleichen Umfang wie das Rechteck $ABCD$.“ Hat Bea recht?",
+          "type": "choice",
+          "options": [
+            "Ja",
+            "Nein, $u_{AEFG} = e(12 + 4\\sqrt{3}) \\approx 18{,}93e$, aber $u_{ABCD} = 18e$"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": "2015-W2a",
+      "part": "W",
+      "number": "W2a",
+      "points": 5.5,
+      "category": "Körper",
+      "text": "Gegeben sind zwei Dreiviertelkreise mit dem Radius $21{,}2\\,\\text{cm}$. Aus ihnen werden der Mantel eines Kegels und der Mantel einer regelmäßigen sechsseitigen Pyramide gefertigt.",
+      "images": [
+        {
+          "name": "2015-W2a-1",
+          "mime": "image/webp",
+          "data": "UklGRjADAABXRUJQVlA4TCQDAAAvBkFCAMegoI0UqXawglQMwT1esKGgkRRnDaEVK7hAQPvqBUWRpEaDGJ4IQBxm0BAPEXAfYjL/Ae58Pjz8g7eQCAE4AhgBDjQ7Cc/neCznN/0q5hAiVHlBF0iQJElumyreOgHQB/3/rxKgCGJ3dgKUHBH9nwB/VOXWxvNGJptvmtEEGOc6A0aBHFABUuAayAEVyAEVyAEVyAEVkkAhCRSSQCEJFJJAIQkUkkDJAiEJFJJAyQIhCZQskCwQkkDJAskCyQLJAiEJlCyQLJAskCwQkkDJAskCyQLJAskCWRlIFkgWSBZIFsjKQLJAskCyQLJAVgaSBZIFsjKQLJCVgawMJAtkZSArA1kZyMpAVgayMpCVgTwnyHOCPCfIc4J8ayDfGkhO8Cwg306cgfftVfeymzgD79u2+vy31fNlY3fgY+Lz31bPl03cZAGj/dtW7U8To/3bdqQ/wt/+9Bv+nuFv3IAHGC6bOwyXzVV32Nv96Y9/Hfjr8L6dCQgJ4/P1x71f6497r4fLRu1PO/vTzv60m280FjPf1B/3fq0/7h09z8HMgdAJZx4+dn5t+Ng5Psxx1ymNxfV8w/vW2/rTzuF962R32Nv9eSjH4zF7dwD42NkdgMvG82XTHQA+dlf2R9g/zq3huuOvvWWsnCyve93mQDl/dKt9IGz5/0mRhsOfnaTZ8PslaTR8jpAmw2cJaTB8npDmwlWENBauJKSpcDUhDYUrCmkmzBFpJMwSaSLME2kgzBRpHswVaRzMFmkazBdpGHxsmgVzRhoFs0aaBJdIg2DmSHPgUmkMXC5NgfkjDYHLphlw6TQCLp8mwBLSAJhJEj4sJcHDchI6LCmBw7ISNswpCRqWl5BhiQkYlplwYakJFpYbAgUWnTBh6QkSlp8QYQ0JENYRggNWk9BgTQkM1pWwYG0JCtYXAgJWmXBgrQkG1hsCAVadMGDtIQRgAKF6YBCpHMYRKgaGEioFhhMqBIYUKgOGFSoChhYqAYYXKgCGGCgaYJyBQgFGGygOYMyBggBGHqAAADYgsCjAduR6AVzbnow+CKM2LZN3YtKG5r7+pA4="
+        },
+        {
+          "name": "2015-W2a-2",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Berechnen Sie die Differenz der beiden Körperhöhen.",
+          "type": "input",
+          "solution": "0,38",
+          "unit": "cm",
+          "tolerance": 0.03
+        }
+      ]
+    },
+    {
+      "id": "2015-W2b",
+      "part": "W",
+      "number": "W2b",
+      "points": 4.5,
+      "category": "Körper",
+      "text": "Ein zusammengesetzter Körper besteht aus einem gleichschenkligen Dreiecksprisma und einem halben Kegel (siehe Skizze). Es gilt: $\\overline{AC} = \\overline{BC}$, $\\overline{AB} = 11{,}4\\,\\text{cm}$, $\\beta = 62{,}0^\\circ$, $V_{ges} = 1280\\,\\text{cm}^3$ (Volumen des zusammengesetzten Körpers).",
+      "images": [
+        {
+          "name": "2015-W2b",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Berechnen Sie die Gesamtlänge $k$ des zusammengesetzten Körpers.",
+          "type": "input",
+          "solution": "23,66",
+          "unit": "cm",
+          "tolerance": 0.1
+        }
+      ]
+    },
+    {
+      "id": "2015-W3a",
+      "part": "W",
+      "number": "W3a",
+      "points": 5.5,
+      "category": "Funktionen",
+      "text": "Zu einer verschobenen, nach oben geöffneten Normalparabel $p$ gehört eine unvollständig ausgefüllte Wertetabelle: $x = 0, 1, 2$ und $y = 11, 6, 3$. Eine Gerade $g$ hat die Steigung $m = -1$ und geht durch den Punkt $P(-2{,}5\\,|\\,6)$. Eine Gerade $h$ verläuft parallel zur Geraden $g$ und geht durch den Scheitelpunkt von $p$.",
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Geben Sie die Gleichung der Parabel $p$ an.",
+          "type": "input",
+          "solution": "y = x^2 - 6x + 11",
+          "alternatives": [
+            "y=(x-3)^2+2"
+          ]
+        },
+        {
+          "id": "b",
+          "question": "Vervollständigen Sie die Wertetabelle für $x = 3, 4, 5$.",
+          "type": "none",
+          "solution": "$y$-Werte: $2;\\ 3;\\ 6$"
+        },
+        {
+          "id": "c",
+          "question": "Weisen Sie rechnerisch nach, dass $p$ und $g$ keine gemeinsamen Punkte haben.",
+          "type": "none",
+          "solution": "$g: y = -x + 3{,}5$. Gleichsetzen ergibt $x^2 - 5x + 7{,}5 = 0$ mit $D = -1{,}25 < 0$, also keine gemeinsamen Punkte."
+        },
+        {
+          "id": "d",
+          "question": "Berechnen Sie die Koordinaten des Schnittpunktes $R$ der Geraden $h$ mit der x-Achse.",
+          "type": "input",
+          "solution": "(5|0)"
+        }
+      ]
+    },
+    {
+      "id": "2015-W3b",
+      "part": "W",
+      "number": "W3b",
+      "points": 4.5,
+      "category": "Funktionen",
+      "text": "Eine Parabel $p_1$ der Form $y = ax^2 + c$ mit dem Scheitelpunkt $S_1(0\\,|\\,4{,}5)$ schneidet die x-Achse in den Punkten $N_1(-3\\,|\\,0)$ und $N_2(3\\,|\\,0)$. Eine nach oben geöffnete Normalparabel $p_2$ hat den Scheitelpunkt $S_2(3\\,|\\,1{,}5)$. Die beiden Parabeln haben einen gemeinsamen Punkt $T$.",
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Berechnen Sie die Koordinaten von $T$.",
+          "type": "input",
+          "solution": "(2|2,5)"
+        },
+        {
+          "id": "b",
+          "question": "Berechnen Sie den Flächeninhalt des Dreiecks $N_1N_2T$.",
+          "type": "input",
+          "solution": "7,5",
+          "unit": "FE",
+          "tolerance": 0
+        },
+        {
+          "id": "c",
+          "question": "Der Punkt $T$ bewegt sich auf der Parabel $p_1$ oberhalb der x-Achse. Für welche Lage von $T$ wird der Flächeninhalt des Dreiecks am größten?",
+          "type": "input",
+          "solution": "(0|4,5)"
+        }
+      ]
+    },
+    {
+      "id": "2015-W4a",
+      "part": "W",
+      "number": "W4a",
+      "points": 5.5,
+      "category": "Wahrscheinlichkeit",
+      "text": "In einem Kartenstapel liegen zwölf Karten: schwarz 6-mal Kreuz und 1-mal Pik, rot 3-mal Herz und 2-mal Karo. Die Karten werden gemischt und verdeckt auf den Tisch gelegt. Zwei Karten werden gleichzeitig gezogen. Gewinnplan: zweimal Karo 10,00 €, zweimal Herz 5,00 €, sonst kein Gewinn. Einsatz pro Spiel: 1,00 €.",
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Wie groß ist die Wahrscheinlichkeit, eine rote und eine schwarze Karte zu erhalten?",
+          "type": "input",
+          "solution": "35/66",
+          "alternatives": [
+            "70/132",
+            "53%"
+          ]
+        },
+        {
+          "id": "b",
+          "question": "Berechnen Sie den Erwartungswert (für den Spieler pro Spiel).",
+          "type": "input",
+          "solution": "-0,62",
+          "unit": "€",
+          "tolerance": 0.01
+        },
+        {
+          "id": "c",
+          "question": "Sophie schlägt vor, den Gewinn für „zweimal Karo“ auf 20,00 € zu erhöhen. Der Betreiber behauptet, er würde dann Verlust machen. Hat er recht?",
+          "type": "choice",
+          "options": [
+            "Ja",
+            "Nein, der Erwartungswert wäre noch −0,47 €"
+          ],
+          "correct": 1
+        }
+      ]
+    },
+    {
+      "id": "2015-W4b",
+      "part": "W",
+      "number": "W4b",
+      "points": 4.5,
+      "category": "Funktionen",
+      "text": "David und Tim messen sich im Kugelstoßen. Bei Davids Stoß verlässt die Kugel seine Hand in einer Höhe von 2,20 m. Nach einer horizontalen Entfernung von 4,30 m hat die Kugel ihre maximale Höhe von 3,90 m erreicht. Die Flugbahn lässt sich annähernd durch eine Parabel mit der Gleichung $y = ax^2 + c$ beschreiben. Bei Tim verlässt die Kugel die Hand in einer Höhe von 1,90 m; die Parabelgleichung lautet $y = -\\frac{1}{10}x^2 + 3{,}5$.",
+      "images": [
+        {
+          "name": "2015-W4b",
+          "mime": "image/webp",
+          "data": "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"
+        }
+      ],
+      "subtasks": [
+        {
+          "id": "a",
+          "question": "Welche Weite hat David erzielt?",
+          "type": "input",
+          "solution": "10,81",
+          "unit": "m",
+          "tolerance": 0.05
+        },
+        {
+          "id": "b",
+          "question": "Um wie viele Meter stößt David weiter als Tim?",
+          "type": "input",
+          "solution": "0,89",
+          "unit": "m",
+          "tolerance": 0.03
+        }
+      ]
+    }
+  ]
+}
